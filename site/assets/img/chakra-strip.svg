@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 110" width="700" height="110" aria-hidden="true" focusable="false">
+  <defs>
+    <style>
+      .ring{fill:none;stroke-width:1.5}
+      .core{opacity:.18}
+      .b{font-family:'Cormorant Garamond','Georgia',serif;font-size:15px;letter-spacing:2px;text-anchor:middle;fill:#c9a85c}
+      .line{stroke:#c9a85c;stroke-width:.75;opacity:.5}
+    </style>
+  </defs>
+  <line class="line" x1="40" y1="45" x2="660" y2="45"/>
+  <g transform="translate(50,45)"><circle class="core" r="22" fill="#d62828"/><circle class="ring" r="22" stroke="#d62828"/><text class="b" y="52">LAM</text></g>
+  <g transform="translate(150,45)"><circle class="core" r="22" fill="#f77f00"/><circle class="ring" r="22" stroke="#f77f00"/><text class="b" y="52">VAM</text></g>
+  <g transform="translate(250,45)"><circle class="core" r="22" fill="#fcbf49"/><circle class="ring" r="22" stroke="#fcbf49"/><text class="b" y="52">RAM</text></g>
+  <g transform="translate(350,45)"><circle class="core" r="22" fill="#2a9d8f"/><circle class="ring" r="22" stroke="#2a9d8f"/><text class="b" y="52">YAM</text></g>
+  <g transform="translate(450,45)"><circle class="core" r="22" fill="#3a86ff"/><circle class="ring" r="22" stroke="#3a86ff"/><text class="b" y="52">HAM</text></g>
+  <g transform="translate(550,45)"><circle class="core" r="22" fill="#4c3d9e"/><circle class="ring" r="22" stroke="#6a5acd"/><text class="b" y="52">OM</text></g>
+  <g transform="translate(650,45)"><circle class="core" r="22" fill="#9b5de5"/><circle class="ring" r="22" stroke="#9b5de5"/><text class="b" y="52">AUM</text></g>
+</svg>
