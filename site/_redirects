@@ -31,12 +31,4 @@
 /residential/                                                          /residential.html            301
 /commercial/                                                           /commercial.html             301
 /locations/                                                            /new-york-ny.html            301
-/blogs/                                                                /blogs.html                  301
-/category/*                                                            /blogs.html                  301
-/feed/*                                                                /blogs.html                  301
 /wp-admin/*                                                            /                            301
-# Retired blog posts
-/blog/dtv-installations-covid-19-safety-policies/                      /blogs.html                  301
-/blog/what-do-i-need-watch-3d-video-home/                              /blogs.html                  301
-/blog/what-3d-home-theater/                                            /blogs.html                  301
-/blog/how-central-vacuum-cleaner-saves-you-energy/                     /blogs.html                  301
