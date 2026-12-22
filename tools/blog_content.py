@@ -4,6 +4,11 @@ DOLBY_SETUP = "https://www.dolby.com/about/support/guide/dolby-atmos-speaker-set
 DOLBY_714 = "https://www.dolby.com/about/support/guide/speaker-setup-guides/7.1.4-overhead-speaker-setup-guide"
 UPSCALE = "https://www.upscalelivingmag.com/brand-features/5-best-smart-motorized-shades-installers-in-manhattan-costs-brands-pro-tips/"
 
+MS_PREP = "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-prep"
+MS_GUIDE = "https://learn.microsoft.com/en-us/microsoftteams/rooms/room-planning-guidance"
+MS_DESIGN = "https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-room-design"
+ZOOM_FW = "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0065712"
+
 POSTS = [
 dict(
  slug="what-motorized-shades-cost-nyc",
@@ -180,5 +185,72 @@ dict(
       ("What does 7.1.4 mean?", f"Seven main speakers, one subwoofer and four height speakers, per [Dolby]({DOLBY_SETUP})."),
       ("Can the theater lights and shades work on one button?", "Yes. With Lutron lighting and shades, one keypad button or app scene can dim the lights and lower the blackout shades together."),
       ("Do you handle the building's COI and work rules?", "Yes. We provide COIs with $2M coverage and schedule around the building's work hours and elevator rules.")],
+),
+dict(
+ slug="video-conferencing-installation-new-york-city",
+ date="2026-12-22",
+ title="Video Conferencing Installation in New York City: A Room-by-Room Guide | NYC Shades & Lights",
+ desc="Video conferencing installation in New York City: what a Teams or Zoom room needs for network, camera, microphones, displays, acoustics and light, plus the building logistics that slow NYC office jobs down.",
+ h1="Video Conferencing Installation in New York City",
+ hero="dtv-installations-conference-room-commissioning.webp",
+ alt="Conference room video system being commissioned",
+ lead="Most bad meeting rooms in New York don't have bad equipment. They have a camera in the wrong spot, a single microphone for a twelve-foot table, glass walls that ring, and a network nobody planned for. Here's what a room actually needs, and what it takes to get it installed in an NYC office building.",
+ sections=[
+  ("The short answer", [
+    "A video conferencing room that works every morning comes down to six things: a wired network drop, a camera below the display, microphone coverage at every seat, display size and count matched to the room, some acoustic treatment, and control of window light. The platform, Microsoft Teams Rooms or Zoom Rooms, decides the software and some network settings. It doesn't change the physics of the room.",
+    "In New York, add a seventh: building logistics. COIs, freight elevator bookings and after-hours work windows decide your schedule more often than the equipment does.",
+  ]),
+  ("Network first, and wired", [
+    f"Microsoft is blunt about this: \"We strongly recommend that you connect your Teams Rooms devices to a wired network for greater stability and performance,\" and it recommends \"10 mbps up/down per Teams Room\" ([Microsoft Learn]({MS_PREP})). Initial setup should be done on a wired connection too.",
+    ("ul", [
+      f"**Proxies.** Teams Rooms \"does not support proxy authentication\" ([Microsoft]({MS_PREP})). If your office runs an authenticating proxy, IT needs an exception before install day.",
+      f"**Sign-in.** Microsoft says not to require interactive MFA or any sign-in step \"that an unattended room cannot complete\" (same source). This is the most common reason a new room sits dark on day one.",
+      f"**Zoom Rooms ports.** Zoom's firewall article lists the room talking to the Zoom cloud on UDP 3478, 3479 and 8801 plus TCP 443, and the controller reaching the room on TCP 9090 and 9091 ([Zoom]({ZOOM_FW})). If the touch controller is on Wi-Fi, client or AP isolation has to be off on that network.",
+      f"**Default passwords.** Teams Rooms ships with a known local admin password, and Microsoft says to change it \"as soon as possible\" ([Microsoft]({MS_PREP})). We do it at commissioning.",
+    ]),
+    "In older Midtown and Downtown buildings, the network closet is often on another floor or across the suite. We confirm the cable path and the switch port during the walkthrough, not the morning of the install.",
+  ]),
+  ("Camera and display at the front of the room", [
+    f"For a standard room, Microsoft's design guidance says \"below the display and centered horizontally is often a good location to get a view of all participants\" ([Microsoft]({MS_DESIGN})). That's where we start. A camera mounted high above a TV makes everyone look like security footage.",
+    f"On displays, Microsoft's planning guide says \"dual displays are recommended for medium or large rooms,\" and a touch console is required for a dual-display setup ([Microsoft]({MS_GUIDE})). One screen shows people, the other shows content, and nobody has to choose.",
+    "Before we mount anything, we check the wall. Plenty of NYC conference rooms have a glass front, a demising wall with no blocking, or a column right where the TV should go. Heavy displays need real backing, and in a glass-walled room the front wall is the one solid wall left, which is also where the cable has to come down.",
+  ]),
+  ("Microphones at every seat", [
+    f"Microsoft's rule is simple: \"Microphone and speaker coverage must include every seat in the room without leaving gaps\" ([Microsoft]({MS_GUIDE})). All-in-one bars work in smaller rooms where people sit close to the device. In a full-size room, Microsoft suggests at least two table microphones \"so that no participants are more than a few feet from one\" ([Microsoft]({MS_DESIGN})).",
+    "This is where most rooms fail. The far end of the table always sounds like a phone call from a parking garage. Ceiling or table mics placed for the real seating plan fix it, and we test from every chair before we leave.",
+  ]),
+  ("Acoustics and light", [
+    f"For a room that fits about ten people, Microsoft's guidance is \"approximately 25 feet wide by 14 feet deep,\" with \"at least two walls\" acoustically treated and the floor \"carpeted or otherwise acoustically treated\" ([Microsoft]({MS_DESIGN})). New York offices love glass and polished concrete, which is exactly the wrong combination for microphones. Panels, a rug, or fabric on one wall make a measurable difference on calls.",
+    f"Light matters as much as sound. Microsoft says rooms with windows should have \"window treatments that allow for external light to be blocked during meetings,\" with even overhead lighting and minimal direct light on the displays to \"avoid introducing glare\" ([Microsoft]({MS_DESIGN})). A west-facing room at 4 PM backlights everyone into silhouettes. Motorized shades on a schedule, and dimmable lighting tied to a Meeting scene, solve that without anyone hunting for a pull cord. That's the part most AV companies skip and the part we do every day: see our [shading and lighting work](../shading-lighting.html).",
+  ]),
+  ("Power and cable at the table", [
+    f"Microsoft calls for power and network at both the table and the equipment location, at a minimum ([Microsoft]({MS_DESIGN})). In an existing NYC office that usually means a floor box, a core drill, or a run through the ceiling and down a table leg. Core drilling a slab usually needs building approval, so we raise it early with management.",
+  ]),
+  ("NYC building logistics", [
+    ("ul", [
+      "**COIs.** Most commercial buildings want a certificate of insurance naming the landlord and managing agent before any vendor gets past the lobby. We turn those around quickly with $2M coverage.",
+      "**Freight and hours.** Displays and racks come up the freight elevator, which has to be booked. Many buildings only allow noisy work, like drilling, before or after business hours.",
+      "**Union buildings.** Some buildings require union labor. We work in them, and there's no extra charge for union or after-hours work.",
+      "**Live offices.** If the floor is occupied, we stage the work so rooms come offline one at a time instead of all at once.",
+    ]),
+  ]),
+  ("How we handle it", [
+    "NYC Shades & Lights is the shading, lighting and AV side of DTV Installations LLC, a licensed low-voltage and AV integrator with about 19 years and more than 1,000 projects across NY, NJ and CT. We're an authorized dealer for all major brands, including Lutron.",
+    ("ul", [
+      "A walkthrough of each room: seating, wall construction, windows, network path and power.",
+      "A line-item quote per room, so you can see camera, audio, display, cabling and labor separately.",
+      "Installation scheduled around your building's rules, with the COI handled by us.",
+      "Commissioning: sign-in, firmware, password changes, a test call from every seat, and a short walkthrough for your staff.",
+      "One-year warranty on labor and parts.",
+    ]),
+    "See our [video conferencing](../video-conferencing.html) and [conference room](../conference-room.html) pages, or call (212) 540-1199 with your floor plan and room count.",
+  ]),
+ ],
+ faq=[("Can a Teams Room run on Wi-Fi?", f"It can, but Microsoft strongly recommends a wired connection and says initial setup should be done wired ([Microsoft]({MS_PREP})). We run a cable drop to every room we install."),
+      ("How much bandwidth does a video conferencing room need?", f"Microsoft recommends 10 Mbps up and down per Teams Room ([Microsoft]({MS_PREP})). Plan for every room in use at once, not just one."),
+      ("Do I need two displays in a conference room?", f"Microsoft recommends dual displays for medium and large rooms ([Microsoft]({MS_GUIDE})). A small huddle room is usually fine with one."),
+      ("Where should the camera go?", f"Below the display and centered is Microsoft's usual starting point for a standard room ([Microsoft]({MS_DESIGN}))."),
+      ("Why does the far end of our table sound bad on calls?", f"Usually there's one microphone at the front of the room. Microsoft says coverage must include every seat without gaps ([Microsoft]({MS_GUIDE})). Adding table or ceiling mics for the real seating plan fixes it."),
+      ("Do you work in union buildings and after hours in Manhattan?", "Yes. There's no extra charge for Manhattan, union or after-hours work, and we provide COIs with $2M coverage.")],
 ),
 ]
