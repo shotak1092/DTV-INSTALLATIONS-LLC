@@ -1,5 +1,7 @@
 """Blog posts. Plain voice, no copied text, no invented projects or prices; published figures cited with links."""
 
+DOLBY_SETUP = "https://www.dolby.com/about/support/guide/dolby-atmos-speaker-setup/"
+DOLBY_714 = "https://www.dolby.com/about/support/guide/speaker-setup-guides/7.1.4-overhead-speaker-setup-guide"
 UPSCALE = "https://www.upscalelivingmag.com/brand-features/5-best-smart-motorized-shades-installers-in-manhattan-costs-brands-pro-tips/"
 
 POSTS = [
@@ -113,5 +115,70 @@ dict(
  ],
  faq=[("Can people see in through solar shades at night?", "Yes. Once it's brighter inside than outside, solar screens become see-through from outside. Use a blackout or dual shade for night privacy."),
       ("What if my ceiling is concrete?", "Use a fascia, an exposed bracket, or build a soffit during a renovation. Cutting a pocket into a concrete slab usually isn't an option.")],
+),
+dict(
+ slug="home-theater-installation-brooklyn",
+ date="2026-12-22",
+ title="Home Theater Installation in Brooklyn: What to Plan For | NYC Shades & Lights",
+ desc="Home theater installation in Brooklyn brownstones, condos and basements: room choice, screen and projector, Dolby Atmos speaker layout, wiring old walls, light control and what to sort out before work starts.",
+ h1="Home Theater Installation in Brooklyn",
+ hero="dtv-installations-two-row-theater-recliners.webp",
+ alt="Two rows of theater recliners in a dedicated home theater",
+ lead="A home theater in Brooklyn usually means one of three rooms: a brownstone cellar or garden level, a spare room in a condo, or a living room that has to double as one. The gear is the easy part. The room, the wiring path and the light are what decide whether it works.",
+ sections=[
+  ("The short answer", [
+    "A good Brooklyn theater comes down to five decisions, roughly in this order: which room, how you'll control light, screen size and type, speaker layout, and how the wire gets from the rack to every speaker and the display. Get the first and last right and the rest is shopping. Get them wrong and no amount of equipment fixes it.",
+    "We plan all five at one walkthrough, then quote line by line so you can see where the money goes.",
+  ]),
+  ("Pick the room before the gear", [
+    ("ul", [
+      "**Brownstone cellar or garden level.** Usually the best candidate: few windows, the most separation from bedrooms, and often open ceilings during a renovation. Check headroom early. Low ceilings limit projector placement and overhead speakers.",
+      "**Spare room in a condo or co-op.** Works well as a dedicated room. Sound travels through shared walls and slabs, so think about your neighbors when you choose subwoofer size and placement.",
+      "**Living room media setup.** A large TV, a sound bar or in-wall speakers, and shades that handle afternoon glare. Less immersive, but it's the room you actually use every day.",
+    ]),
+  ]),
+  ("Light control comes first", [
+    "Projectors and big screens both lose contrast the moment daylight hits them. A theater with windows needs blackout shades, ideally with side channels so light doesn't leak at the edges. If it's a dual-use living room, a solar shade for the day and a blackout for movie night on the same bracket covers both.",
+    "Then the lights. Dimmable lighting tied to scenes (a Watch scene that drops the room lights, brings the shades down and leaves a low step light on) is what makes a room feel like a theater instead of a TV room. On Lutron, that's one button on a keypad or in the app. More on [Lutron shades and control](../lutron-shades.html) and our [Brooklyn shade work](../motorized-shades-brooklyn.html).",
+  ]),
+  ("Screen: TV or projector", [
+    "In a room you can make dark, a projector and a fixed screen give you a bigger image for the space. In a room with windows you'll use in daylight, a large TV is usually the better call, since it holds up against ambient light far better.",
+    "Either way, sightlines matter more than spec sheets. Two rows of seating needs a riser or a higher screen so the back row isn't watching the front row's heads. In a brownstone, also check where the screen wall is relative to the chimney breast and any radiators before you commit to a layout.",
+  ]),
+  ("Speaker layout and Dolby Atmos", [
+    f"Dolby lists home layouts from 5.1 up to 7.1.4. The last number is the height channels, so 7.1.4 means \"seven main speakers, one subwoofer, and four overhead or height speakers\" ([Dolby]({DOLBY_SETUP})). Height speakers are \"either installed in the ceiling of the listening space or are upward-firing speakers that bounce sound off the ceiling\" (same source).",
+    f"Dolby recommends main speakers at about seated ear height, which it puts at about 3.9 feet off the floor, angled toward the listening position. For overhead installs it says plainly: \"We recommend you use professional installers who have experience with overhead speakers\" ([Dolby 7.1.4 guide]({DOLBY_714})).",
+    "In practice, in-ceiling speakers are the better choice when you can get into the ceiling. Upward-firing speakers are a fallback for rooms where you can't. In a cellar with open joists or a gut renovation, cutting in four ceiling speakers is straightforward. In a finished condo with a concrete slab above, it may not be, and that's when an in-wall or upward-firing layout makes sense.",
+  ]),
+  ("Wiring old Brooklyn walls", [
+    "This is where Brooklyn jobs differ from new construction. Brownstones and older row houses often have plaster and lath walls, joists running the \"wrong\" way for your cable path, and decades of earlier work hidden inside. Fishing wire is possible, but it takes planning and patience, and sometimes the cleanest route is through a closet or down from the floor above.",
+    ("ul", [
+      "**Renovating?** Run speaker wire, HDMI or fiber to the display, network, and conduit to the screen and projector location while the walls are open. Conduit is cheap insurance for whatever comes next.",
+      "**Already finished?** We plan routes to minimize patching and tell you up front where a wall or ceiling will need to be opened.",
+      "**Equipment location.** Put the receiver or processor, streaming gear and network switch in a ventilated rack or closet, not inside a sealed cabinet under the TV.",
+    ]),
+  ]),
+  ("Building and neighbor details", [
+    "In a condo or co-op, the board or management usually wants a certificate of insurance before work starts, and many buildings limit work hours and freight elevator use. Ask for the alteration rules early so scheduling doesn't stall the job. If the house is in a landmarked district, check the rules before anything that touches the exterior, like a new wall penetration or an antenna.",
+    "Bass carries through floors more than anything else. If there are neighbors below or beside you, choose subwoofer placement with that in mind and keep it off shared walls where you can.",
+  ]),
+  ("How we handle it", [
+    "We're the shading, lighting and AV side of DTV Installations LLC, a licensed low-voltage and AV integrator that has worked across NYC for about 19 years and more than 1,000 projects in NY, NJ and CT. We're an authorized dealer for the major brands, including Lutron.",
+    ("ul", [
+      "One walkthrough covering room, light, screen, speakers and wire path, then a line-item quote.",
+      "We handle the building paperwork, including COIs with $2M coverage, and work to the building's hours.",
+      "No extra charge for union or after-hours work.",
+      "Calibration and programming at the end: speaker levels, one-button scenes, and a walkthrough for everyone who'll use it.",
+      "One-year warranty on labor and parts.",
+    ]),
+    "See our [home theater work](../home-theater.html) and the areas we cover in [Brooklyn](../brooklyn-ny.html), or call (212) 540-1199.",
+  ]),
+ ],
+ faq=[("Do I need in-ceiling speakers for Dolby Atmos?", f"No. Dolby says height speakers can be installed in the ceiling or be upward-firing speakers that bounce sound off it ([Dolby]({DOLBY_SETUP})). In-ceiling is our first choice when the ceiling is accessible."),
+      ("Can you install a theater in a finished brownstone without tearing up walls?", "Usually, yes. Plaster walls and old framing take more planning to fish wire through, and we'll tell you at the walkthrough if any spot will need a wall or ceiling opened and patched."),
+      ("Is a projector or a TV better for a Brooklyn apartment?", "If you can make the room dark, a projector gives a bigger picture. If the room gets daylight and you use it during the day, a large TV usually looks better."),
+      ("What does 7.1.4 mean?", f"Seven main speakers, one subwoofer and four height speakers, per [Dolby]({DOLBY_SETUP})."),
+      ("Can the theater lights and shades work on one button?", "Yes. With Lutron lighting and shades, one keypad button or app scene can dim the lights and lower the blackout shades together."),
+      ("Do you handle the building's COI and work rules?", "Yes. We provide COIs with $2M coverage and schedule around the building's work hours and elevator rules.")],
 ),
 ]
