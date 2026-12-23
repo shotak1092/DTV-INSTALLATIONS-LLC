@@ -9,11 +9,16 @@ MS_GUIDE = "https://learn.microsoft.com/en-us/microsoftteams/rooms/room-planning
 MS_DESIGN = "https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-room-design"
 ZOOM_FW = "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0065712"
 
+EPSON_QB1000 = "https://epson.com/For-Home/Projectors/Pro-Cinema/QB1000-4K-HDR-3,300-Lumen-3LCD-Laser-Projector-Black/p/V11HB23120"
+SONY_BP8 = "https://sony.mediaroom.com/2024-09-05-Cinema-is-Coming-Home-Sony-Electronics-Introduces-Two-New-4K-HDR-Laser-BRAVIA-R-Projectors-with-XR-Processor"
+JVC_NZ800 = "https://www.jvc.com/usa/projectors/procision/dla-nz800/"
+JVC_NZ800_SPECS = "https://www.projectorcentral.com/jvc-dla-nz800.htm"
+
 POSTS = [
 dict(
  slug="what-motorized-shades-cost-nyc",
  date="2026-12-17",
- title="What Motorized Shades Really Cost in an NYC Apartment | NYC Shades & Lights",
+ title="What Motorized Shades Really Cost in an NYC Apartment",
  desc="A straight answer on motorized shade pricing in New York: the published per-window range, what pushes it up, and where people overspend or underspend.",
  h1="What Motorized Shades Really Cost in an NYC Apartment",
  hero="dtv-installations-living-room-shades-lowered-evening.webp",
@@ -49,8 +54,8 @@ dict(
 dict(
  slug="lutron-caseta-vs-radiora-3",
  date="2026-12-17",
- title="Lutron Caséta vs RadioRA 3: Which One Fits Your Home? | NYC Shades & Lights",
- desc="Caséta and RadioRA 3 both run Lutron lights and shades. Here's how they differ in scale, keypads, shades and setup, and which one makes sense for an NYC apartment or house.",
+ title="Lutron Caséta vs RadioRA 3: Which Fits Your Home?",
+ desc="Caséta vs RadioRA 3 for Lutron lights and shades: how they differ in scale, keypads and setup, and which fits an NYC apartment or house.",
  h1="Lutron Caséta vs RadioRA 3: Which One Fits Your Home?",
  hero="keypad-living-room-shades.webp",
  alt="Lutron keypad controlling living room shades",
@@ -89,8 +94,8 @@ dict(
 dict(
  slug="shades-for-floor-to-ceiling-windows-nyc",
  date="2026-12-17",
- title="Shades for Floor-to-Ceiling Glass in NYC Apartments | NYC Shades & Lights",
- desc="Glare, heat and privacy on a wall of glass: how to choose solar, blackout and dual shades, handle concrete ceilings and building rules, and size shades for wide windows.",
+ title="Shades for Floor-to-Ceiling Windows in NYC Apartments",
+ desc="Glare, heat and privacy on a wall of glass: choosing solar, blackout and dual shades, concrete ceilings, building rules and sizing for wide windows.",
  h1="Shades for Floor-to-Ceiling Glass in NYC Apartments",
  hero="dtv-installations-terrace-solar-shades-manhattan.webp",
  alt="Solar roller shades over floor-to-ceiling glass facing a Manhattan terrace",
@@ -124,8 +129,8 @@ dict(
 dict(
  slug="home-theater-installation-brooklyn",
  date="2026-12-22",
- title="Home Theater Installation in Brooklyn: What to Plan For | NYC Shades & Lights",
- desc="Home theater installation in Brooklyn brownstones, condos and basements: room choice, screen and projector, Dolby Atmos speaker layout, wiring old walls, light control and what to sort out before work starts.",
+ title="Home Theater Installation in Brooklyn: What to Plan For",
+ desc="Home theaters in Brooklyn brownstones, condos and basements: room choice, screen, Atmos layout, old-wall wiring and light control, planned up front.",
  h1="Home Theater Installation in Brooklyn",
  hero="dtv-installations-two-row-theater-recliners.webp",
  alt="Two rows of theater recliners in a dedicated home theater",
@@ -176,7 +181,7 @@ dict(
       "Calibration and programming at the end: speaker levels, one-button scenes, and a walkthrough for everyone who'll use it.",
       "One-year warranty on labor and parts.",
     ]),
-    "See our [home theater work](../home-theater.html) and the areas we cover in [Brooklyn](../brooklyn-ny.html), or call (212) 540-1199.",
+    "See our [home theater work](../home-theater.html) and the areas we cover in [Brooklyn](../brooklyn-ny.html), or call (929) 828-4089.",
   ]),
  ],
  faq=[("Do I need in-ceiling speakers for Dolby Atmos?", f"No. Dolby says height speakers can be installed in the ceiling or be upward-firing speakers that bounce sound off it ([Dolby]({DOLBY_SETUP})). In-ceiling is our first choice when the ceiling is accessible."),
@@ -189,8 +194,8 @@ dict(
 dict(
  slug="video-conferencing-installation-new-york-city",
  date="2026-12-22",
- title="Video Conferencing Installation in New York City: A Room-by-Room Guide | NYC Shades & Lights",
- desc="Video conferencing installation in New York City: what a Teams or Zoom room needs for network, camera, microphones, displays, acoustics and light, plus the building logistics that slow NYC office jobs down.",
+ title="Video Conferencing Installation NYC: Room-by-Room Guide",
+ desc="What a Teams or Zoom room in NYC needs: network, camera, mics, displays, acoustics and light, plus the building logistics that slow office jobs down.",
  h1="Video Conferencing Installation in New York City",
  hero="dtv-installations-conference-room-commissioning.webp",
  alt="Conference room video system being commissioned",
@@ -243,7 +248,7 @@ dict(
       "Commissioning: sign-in, firmware, password changes, a test call from every seat, and a short walkthrough for your staff.",
       "One-year warranty on labor and parts.",
     ]),
-    "See our [video conferencing](../video-conferencing.html) and [conference room](../conference-room.html) pages, or call (212) 540-1199 with your floor plan and room count.",
+    "See our [video conferencing](../video-conferencing.html) and [conference room](../conference-room.html) pages, or call (929) 828-4089 with your floor plan and room count.",
   ]),
  ],
  faq=[("Can a Teams Room run on Wi-Fi?", f"It can, but Microsoft strongly recommends a wired connection and says initial setup should be done wired ([Microsoft]({MS_PREP})). We run a cable drop to every room we install."),
@@ -252,5 +257,72 @@ dict(
       ("Where should the camera go?", f"Below the display and centered is Microsoft's usual starting point for a standard room ([Microsoft]({MS_DESIGN}))."),
       ("Why does the far end of our table sound bad on calls?", f"Usually there's one microphone at the front of the room. Microsoft says coverage must include every seat without gaps ([Microsoft]({MS_GUIDE})). Adding table or ceiling mics for the real seating plan fixes it."),
       ("Do you work in union buildings and after hours in Manhattan?", "Yes. There's no extra charge for Manhattan, union or after-hours work, and we provide COIs with $2M coverage.")],
+),
+dict(
+ slug="best-4k-laser-projectors-home-theater",
+ date="2026-12-22",
+ title="Best 4K Laser Projectors for Home Theaters (2026)",
+ desc="Epson QB1000, Sony Bravia Projector 8 or JVC DLA-NZ800? How to pick a 4K laser projector by room light and contrast, plus the screen and shades that make it work.",
+ h1="Best 4K Laser Projectors for Home Theaters in 2026",
+ hero="dtv-installations-installer-mounting-projector-ladder.webp",
+ alt="Installer mounting a home theater projector from a ladder",
+ lead="For 2026 and into 2027, picking a 4K laser projector comes down to one question: how dark is your room? Three models cover almost every room we see. The Epson QB1000 for rooms that keep some light, the Sony Bravia Projector 8 for the best picture processing, and the JVC DLA-NZ800 for a dedicated dark theater where black levels matter most.",
+ sections=[
+  ("Start with the room, not the spec sheet", [
+    "Most people shop by brightness numbers and price. We start with the room, because the same projector can look incredible in one space and washed out in another. Here's how we sort it on a walkthrough:",
+    ("ul", [
+      "**Bright media room or living room.** Windows, light walls, people watching in the afternoon. You need brightness first, and a screen that rejects ambient light.",
+      "**Mixed-use room.** Dark at night, some daylight during the day. Good processing and solid brightness, plus shades you can drop for movie night.",
+      "**Dedicated dark theater.** No windows or full blackout, dark walls and ceiling. Contrast and black level are what you'll notice, so that's where the money should go.",
+    ]),
+    "Once we know which room you have, the projector choice gets a lot simpler.",
+  ]),
+  ("Epson QB1000: for rooms that keep some light", [
+    f"The [Epson QB1000]({EPSON_QB1000}) is a 3LCD laser projector rated at 3,300 lumens for both color and white brightness. That matters in a room that isn't fully dark, because a 3LCD design keeps color brightness up instead of trading it away for a bright white number.",
+    "It reaches 4K on screen with Epson's pixel-shift enhancement rather than a native 4K chip. In a bright room most people can't see the difference from their seat, and the extra light output does more for the picture than native resolution would.",
+    "From an install standpoint it's easy to place. It has motorized zoom, focus and lens shift with a wide range, plus lens memory presets, so it fits awkward NYC ceilings and lets you switch between screen shapes without moving the projector. Epson lists the MSRP at around $8,500.",
+  ]),
+  ("Sony Bravia Projector 8: the best processing", [
+    f"The [Sony Bravia Projector 8]({SONY_BP8}) (model VPL-XW6100ES) is a native 4K laser projector built around the same XR picture processing Sony uses in its Bravia TVs. Sony rates it at up to 2,700 lumens and notes that laser output drops over time with use, which is true of every laser projector.",
+    "Where it stands out is HDR and sharpness. Bright highlights hold detail, motion is clean, and fine texture looks crisp. It's a strong pick for a mixed-use room or a theater where you watch a lot of sports and streaming HDR, and it's a good gaming projector too. Sony lists it at around $16,000.",
+  ]),
+  ("JVC DLA-NZ800: the benchmark for black levels", [
+    f"For a true dark theater, the [JVC DLA-NZ800]({JVC_NZ800}) is still the one to beat. It uses three native 4K D-ILA chips with a laser light source and is rated at 2,700 lumens. Projector Central lists its native contrast at 100,000:1, and it can show 8K using JVC's pixel shifting ([Projector Central]({JVC_NZ800_SPECS})).",
+    "What that means in a dark room: blacks look black, not gray, and dark scenes keep their shadow detail. That's the thing you notice in a dedicated theater with dark walls, and it's why this projector belongs in that room and not in a bright living room. Its list price is around $19,000. JVC also makes the step-up DLA-NZ900 for theaters that want even more.",
+  ]),
+  ("Quick comparison", [
+    ("table", ["Projector", "Best room", "Light output", "Why pick it"], [
+      ["Epson QB1000", "Bright media or living room", "3,300 lumens", "Brightness, color, easy placement"],
+      ["Sony Bravia Projector 8", "Mixed-use room or theater", "Up to 2,700 lumens", "HDR processing, sharpness, motion"],
+      ["JVC DLA-NZ800", "Dedicated dark theater", "2,700 lumens", "Black levels and native contrast"],
+    ]),
+    "Prices above are manufacturer list prices and change often. We quote current pricing at the walkthrough.",
+  ]),
+  ("The screen matters as much as the projector", [
+    "A great projector on the wrong screen is wasted money. In a room with daylight or light walls, an ambient-light-rejecting screen keeps contrast up by sending the projector's light back to you and not the side walls. In a dark theater, a high-quality white or slightly gray screen lets a projector like the JVC show everything it can.",
+    "We're a Screen Innovations dealer, an Epson dealer and an authorized Sony dealer, so we match the screen to the projector and the room instead of selling whatever is in stock.",
+  ]),
+  ("Control the light, and any projector looks better", [
+    f"The cheapest upgrade for any projector is controlling the light in the room. Blackout shades with side channels stop daylight leaking at the edges. In a living room, a solar shade for the day and a blackout for movie night on one bracket covers both. With [Lutron shades]({'../lutron-shades.html'}) and lighting tied together, one Watch button can dim the lights, lower the shades and leave a low step light on.",
+    "More on how that works on our [shades and lighting](../shading-lighting.html) page.",
+  ]),
+  ("How we handle a projector install", [
+    "We're the shading, lighting and AV side of DTV Installations LLC, working across NYC for about 19 years and more than 1,000 projects.",
+    ("ul", [
+      "One walkthrough to check room light, throw distance, ceiling type and seating, then a line-item quote.",
+      "Mounting, wiring and screen install, with the gear in a ventilated rack or closet.",
+      "Setup at the end: lens alignment, picture modes for day and night, and one-button scenes with the lights and shades.",
+      "COIs with $2M coverage for condo and co-op buildings, and no extra charge for Manhattan, union or after-hours work.",
+      "One-year warranty on labor and parts.",
+    ]),
+    "See our [home theater work](../home-theater.html) and [home theaters in Manhattan](../home-theater-manhattan.html), or call (929) 828-4089.",
+  ]),
+ ],
+ faq=[("Which 4K laser projector is best for a bright living room?", "The Epson QB1000 is our pick for rooms that keep some light. It's rated at 3,300 lumens and holds color brightness well. Pair it with an ambient-light-rejecting screen."),
+      ("Which projector has the best black levels?", "The JVC DLA-NZ800. It uses native 4K D-ILA chips with very high native contrast, which shows best in a dedicated dark theater."),
+      ("Is the Sony Bravia Projector 8 native 4K?", "Yes. Sony describes it as a native 4K laser projector with its XR processor, rated at up to 2,700 lumens."),
+      ("Do I need a special screen?", "In a room with daylight or light walls, an ambient-light-rejecting screen makes a big difference. In a dark theater, a quality white or gray screen is usually the better match."),
+      ("Can the projector, lights and shades work on one button?", "Yes. With Lutron shades and lighting, one keypad button or app scene can lower the blackout shades and dim the lights for movie night."),
+      ("Do you install projectors in NYC condos and co-ops?", "Yes. We handle the building COI with $2M coverage and work within the building's hours and elevator rules.")],
 ),
 ]

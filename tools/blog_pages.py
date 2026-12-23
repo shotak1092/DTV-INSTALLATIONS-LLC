@@ -88,7 +88,7 @@ def index_page():
   </div></section>'''
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "NYC Shades & Lights Blog", "url": url,
           "blogPost": [{"@type": "BlogPosting", "headline": p["h1"], "url": f"{DOMAIN}/blog/{p['slug']}.html", "datePublished": p["date"]} for p in POSTS]}
-    (OUT / "index.html").write_text(shell(head_for("Blog | Motorized Shades & Lighting in NYC | NYC Shades & Lights",
+    (OUT / "index.html").write_text(shell(head_for("Shades & Lighting Blog | NYC Shades & Lights",
         "Plain answers on motorized shades, Lutron lighting control and smart homes in New York, from the NYC Shades & Lights install team.", url,
         DOMAIN + "/assets/work/" + POSTS[0]["hero"]), ld, body))
 
