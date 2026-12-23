@@ -89,7 +89,7 @@ def cta():
     <div style="max-width: 1000px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 18px">
       <h2 style="{H2}">Tell us about the windows.</h2>
       <p style="{P}">Send a few photos and rough window sizes, or book a site visit. We measure, recommend fabrics and controls, and give you a written quote.</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #D4AF55; color: #15110d; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Request a Quote</a><a href="tel:9298284089" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1px solid rgba(236,230,220,0.5); color: #ece6dc; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Call (929) 828-4089</a></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #D4AF55; color: #15110d; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Request a Quote</a><a href="tel:2125401199" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1px solid rgba(236,230,220,0.5); color: #ece6dc; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Call (212) 540-1199</a></div>
     </div>
   </section>'''
 
@@ -109,7 +109,7 @@ def build(p):
         {"@type": "Service", "name": p["h1"], "serviceType": p.get("service", "Motorized shade installation"), "url": url,
          "areaServed": p.get("area", ["Manhattan", "Brooklyn", "Queens", "Staten Island", "The Bronx", "Long Island", "Westchester", "New Jersey", "Connecticut"]),
          "provider": {"@type": "HomeAndConstructionBusiness", "name": "NYC Shades & Lights", "parentOrganization": {"@type": "Organization", "name": "DTV Installations LLC"},
-                      "telephone": "+1-929-828-4089", "url": DOMAIN + "/", "address": {"@type": "PostalAddress", "streetAddress": "116 E 31st St", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US"}}},
+                      "telephone": "+1-212-540-1199", "url": DOMAIN + "/", "address": {"@type": "PostalAddress", "streetAddress": "116 E 31st St", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US"}}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in p["faq"]]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
@@ -124,7 +124,7 @@ def build(p):
       <p style="margin: 0; max-width: 720px; font-size: 18px; color: #d4ccbf">{inline(p['lead'])}</p>
       <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 6px">
         <a href="contact.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #D4AF55; color: #15110d; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Request a Quote</a>
-        <a href="tel:9298284089" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1px solid rgba(236,230,220,0.5); color: #ece6dc; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Call (929) 828-4089</a>
+        <a href="tel:2125401199" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1px solid rgba(236,230,220,0.5); color: #ece6dc; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase">Call (212) 540-1199</a>
       </div>
     </div>
   </section>'''

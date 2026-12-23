@@ -158,7 +158,7 @@ dict(
 dict(
  slug="motorized-shades-manhattan.html",
  title="Motorized Shades Manhattan | Lutron Shade Installer | NYC Shades & Lights",
- desc="Motorized shades for Manhattan apartments, co-ops, condos and offices. Lutron dealer handling COIs, alteration agreements and building rules. Call (929) 828-4089.",
+ desc="Motorized shades for Manhattan apartments, co-ops, condos and offices. Lutron dealer handling COIs, alteration agreements and building rules. Call (212) 540-1199.",
  h1="Motorized Shades in Manhattan",
  hero="dtv-installations-terrace-solar-shades-manhattan.webp",
  lead="From floor-to-ceiling glass in a Midtown high-rise to tall prewar windows on the Upper West Side, we install Lutron motorized shades across Manhattan and work inside each building's rules.",
@@ -195,7 +195,7 @@ dict(
 dict(
  slug="motorized-shades-brooklyn.html",
  title="Motorized Shades Brooklyn | Lutron Shade Installer | NYC Shades & Lights",
- desc="Motorized shades for Brooklyn brownstones, lofts and condos. Blackout, solar and dual Lutron shades installed and programmed by an authorized dealer. Call (929) 828-4089.",
+ desc="Motorized shades for Brooklyn brownstones, lofts and condos. Blackout, solar and dual Lutron shades installed and programmed by an authorized dealer. Call (212) 540-1199.",
  h1="Motorized Shades in Brooklyn",
  hero="dtv-installations-brooklyn-bedroom-shades-raised.webp",
  lead="Tall brownstone windows, warehouse lofts and new waterfront condos all need something different. We install Lutron motorized shades across Brooklyn, sized and powered for the building you're in.",
