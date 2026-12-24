@@ -1,9 +1,8 @@
 """Add/refresh the Residential and Commercial dropdowns on every page. Safe to re-run. Keeps line counts unchanged."""
 import re, pathlib
 SITE = pathlib.Path(__file__).resolve().parent.parent / "site"
-RES = [("window-treatments-nyc", "Window Treatments"), ("shading-lighting", "Lighting Control"), ("battery-operated-window-treatments-nyc", "Battery Operated Shades"), ("lutron-shades", "Lutron Shades"),
-       ("roller-blackout-solar-shades", "Roller, Blackout &amp; Solar"), ("smart-home", "Smart Home"),
-       ("home-theater", "Home Theater"), ("home-audio", "Home Audio"), ("tv-mounting", "TV Mounting"), ("cctv", "Security Cameras"), ("intercom", "Video Intercom"), ("residential", "All Residential")]
+RES = [("window-treatments-nyc", "Window Treatments"), ("shading-lighting", "Lighting Control"), ("smart-home", "Smart Home"),
+       ("home-theater", "Home Theater"), ("home-audio", "Home Audio"), ("tv-mounting", "TV Mounting"), ("residential", "All Residential")]
 COM = [("window-treatments-nyc", "Window Treatments", "#commercial"), ("conference-room", "Conference Rooms"), ("zoom-rooms-nyc", "Zoom Rooms"), ("neat-board-installation-nyc", "Neat Boards"),
        ("microsoft-teams-rooms-nyc", "Teams &amp; Logitech Rooms"), ("office-sound-system-nyc", "Office Sound Systems"), ("digital-signage", "Digital Signage"),
        ("restaurants", "Restaurants"), ("hotels", "Hotels"), ("churches", "Churches"), ("commercial", "All Commercial")]

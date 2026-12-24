@@ -64,6 +64,16 @@ def faq_html(faqs):
   </section>'''
 
 
+def cards(title, items):
+    c = "".join(f'''<a href="{h}" style="display: flex; flex-direction: column; background: #12100e; border: 1px solid rgba(236,230,220,0.1); color: #ece6dc"><img src="assets/work/{img}" alt="{e(alt)}" loading="lazy" style="width: 100%; height: 210px; object-fit: cover"><span style="padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bodoni Moda', serif; font-size: 23px; color: #f6f1e8">{e(t)}</span><span style="font-size: 14px; color: #a89f92">{e(d)}</span></span></a>''' for h, img, alt, t, d in items)
+    return f'''  <section style="background: #0d0b0a; border-top: 1px solid rgba(236,230,220,0.06)">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 72px 32px; display: flex; flex-direction: column; gap: 30px">
+      <h2 style="{H2}">{e(title)}</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">{c}</div>
+    </div>
+  </section>'''
+
+
 def related(links):
     c = "".join(f'<a href="{h}" style="{CHIP}">{e(t)}</a>' for h, t in links)
     return f'''  <section style="background: #0d0b0a; border-top: 1px solid rgba(236,230,220,0.06)">
@@ -163,7 +173,13 @@ RELATED_SHADES = [("window-treatments-nyc.html", "Window Treatments NYC"), ("bat
                   ("motorized-shades-brooklyn.html", "Motorized Shades Brooklyn"), ("shading-lighting.html", "Shades & Lighting Control")]
 
 PAGES += [
- dict(slug="window-treatments-nyc", related=RELATED_SHADES, title="Window Treatments NYC | Motorized Shades &amp; Drapery",
+ dict(slug="window-treatments-nyc", related=RELATED_SHADES,
+      cards=("Every kind of shade we install.", [
+        ("battery-operated-window-treatments-nyc.html", "dtv-installations-living-room-terrace-door-shade.webp", "Motorized shade over a terrace door", "Battery Operated", "No wires, no opened walls. For finished apartments."),
+        ("lutron-shades.html", "dtv-installations-loft-shades-built-ins.webp", "Loft with Lutron shades and built-ins", "Lutron Shades", "Serena, Triathlon, Sivoia QS and Palladiom."),
+        ("roller-blackout-solar-shades.html", "dtv-installations-waterfront-bedroom-shades-lowered.webp", "Bedroom with blackout shades lowered", "Roller, Blackout & Solar", "Dark bedrooms, less glare, or both on one window."),
+        ("motorized-shades-cost.html", "dtv-installations-shade-fabric-swatch-openness.webp", "Shade fabric sample held against a window", "What Shades Cost", "What moves the price, window by window."),
+      ]), title="Window Treatments NYC | Motorized Shades &amp; Drapery",
       desc="Custom window treatments in NYC: motorized shades, blackout, solar and roman shades, and drapery. Measured, installed and programmed. Call (212) 540-1199.",
       crumb="Window Treatments NYC", img="dtv-installations-double-height-living-room-solar-shades-lowered.webp",
       eyebrow="Window Treatments", h1="Motorized Window Treatments in NYC",
@@ -240,6 +256,8 @@ def build(p):
                 ln = f'<script type="application/ld+json">{json.dumps(crumb, ensure_ascii=False)}</script>'
         out.append(ln)
     body = [hero(p["img"], p["eyebrow"], p["h1"], p["lead"])]
+    if p.get("cards"):
+        body.append(cards(*p["cards"]))
     for i, (t, ps, items, *anchor) in enumerate(p["sections"]):
         sec = section(i + 1, t, ps, items, dark=(i % 2 == 0))
         body.append(sec.replace("<section ", f'<section id="{anchor[0]}" ', 1) if anchor else sec)
