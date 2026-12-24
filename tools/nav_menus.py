@@ -3,7 +3,7 @@ import re, pathlib
 SITE = pathlib.Path(__file__).resolve().parent.parent / "site"
 RES = [("window-treatments-nyc", "Window Treatments"), ("shading-lighting", "Lighting Control"), ("smart-home", "Smart Home"),
        ("home-theater", "Home Theater"), ("home-audio", "Home Audio"), ("tv-mounting", "TV Mounting"), ("residential", "All Residential")]
-COM = [("window-treatments-nyc", "Window Treatments", "#commercial"), ("conference-room", "Conference Rooms"), ("zoom-rooms-nyc", "Zoom Rooms"), ("neat-board-installation-nyc", "Neat Boards"),
+COM = [("window-treatments-nyc", "Window Treatments", "#commercial"), ("shading-lighting", "Lighting Control"), ("conference-room", "Conference Rooms"), ("zoom-rooms-nyc", "Zoom Rooms"), ("neat-board-installation-nyc", "Neat Boards"),
        ("microsoft-teams-rooms-nyc", "Teams &amp; Logitech Rooms"), ("office-sound-system-nyc", "Office Sound Systems"), ("digital-signage", "Digital Signage"),
        ("restaurants", "Restaurants"), ("hotels", "Hotels"), ("churches", "Churches"), ("commercial", "All Commercial")]
 CSS = ("/*dd*/.dd{position:relative;display:inline-flex;align-items:flex-start;gap:2px}.dd-b{background:none;border:0;color:#D4AF55;cursor:pointer;font-size:11px;line-height:1;padding:4px 6px;margin:-1px 0 0}"
