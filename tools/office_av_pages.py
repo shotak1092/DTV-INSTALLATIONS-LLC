@@ -157,6 +157,57 @@ PAGES = [
             COMMON_FAQ_BUILDING, COMMON_FAQ_WARRANTY]),
 ]
 
+RELATED_SHADES = [("window-treatments-nyc.html", "Window Treatments NYC"), ("battery-operated-window-treatments-nyc.html", "Battery Operated Window Treatments"),
+                  ("lutron-shades.html", "Lutron Shades"), ("roller-blackout-solar-shades.html", "Roller, Blackout & Solar"),
+                  ("motorized-shades-cost.html", "What Shades Cost"), ("motorized-shades-manhattan.html", "Motorized Shades Manhattan"),
+                  ("motorized-shades-brooklyn.html", "Motorized Shades Brooklyn"), ("shading-lighting.html", "Shades & Lighting Control")]
+
+PAGES += [
+ dict(slug="window-treatments-nyc", related=RELATED_SHADES, title="Window Treatments NYC | Motorized Shades &amp; Drapery",
+      desc="Custom window treatments in NYC: motorized shades, blackout, solar and roman shades, and drapery. Measured, installed and programmed. Call (212) 540-1199.",
+      crumb="Window Treatments NYC", img="dtv-installations-double-height-living-room-solar-shades-lowered.webp",
+      eyebrow="Window Treatments", h1="Motorized Window Treatments in NYC",
+      lead="Custom shades and drapery for New York homes and offices, measured, installed and programmed by one team. Battery operated or hardwired, run from a keypad, a remote or your phone.",
+      sections=[
+        ("Window treatments we install", ["Most New York windows need one of three things: privacy, darkness or less glare. We start with what bothers you about the room, then match the fabric and the shade to it.", f'For fabric and openness details, see <a href="roller-blackout-solar-shades.html" {A}>roller, blackout and solar shades</a>.'],
+         ["Roller shades: clean and simple, the most common choice", "Blackout shades for bedrooms, with side channels to stop light at the edges", "Solar shades that cut glare and keep the view", "Dual shades: blackout and sheer on the same window", "Roman shades and motorized drapery for a softer look"]),
+        ("Motorized window treatments", ["A motorized window treatment opens and closes on its own: by keypad, remote, phone, voice or a schedule. It makes the most sense on tall windows, wide glass, windows behind furniture and rooms with a lot of shades.", f'We are an authorized Lutron dealer, so shades and lights can run from the same keypad. See <a href="lutron-shades.html" {A}>Lutron shades</a>.'],
+         ["One button for a single shade, a room or the whole apartment", "Schedules: down when the sun hits, back up at sunset", "Shades and lights on the same keypad", "Phone control when you're away", "Every shade lined up at the same height"]),
+        ("Battery operated or hardwired", [f'<a href="battery-operated-window-treatments-nyc.html" {A}>Battery operated window treatments</a> go into a finished apartment with no wall opening. Hardwired shades need a wire at each window, so they fit best in a renovation, when the walls or ceiling are already open.', "If you're renovating, call us before the ceiling closes. That's the time to build a pocket, so the shade disappears when it's up."],
+         ["Battery: finished homes, rentals, co-ops, a few windows", "Hardwired: renovations, new construction, many or very large windows", "Recessed ceiling pockets, planned with your contractor", "A mix of both when some windows are easy to wire and some aren't"]),
+        ("From measuring to the last shade", [f'Window treatments are custom made, so the measuring matters most. We measure every window ourselves, bring fabric samples to your light, and give you a written price. For what moves the price, see <a href="motorized-shades-cost.html" {A}>what motorized shades cost</a>.'],
+         ["Visit, measurements and fabric samples", "Written quote, window by window", "Shades ordered to your exact sizes", "Installation, leveling and programming", "We show you the keypad, the app and the schedule"]),
+      ],
+      fig=("dtv-installations-bedroom-tv-lift-roman-shades-wide.webp", "Bedroom with motorized roman shades, drapery and a TV lift cabinet"),
+      faqs=[("What are motorized window treatments?", "They are shades, blinds or drapery with a small motor inside, so they open and close by button, phone, voice or schedule instead of a cord or by hand."),
+            ("Are blinds and shades the same thing?", "People use both words. Blinds have slats that tilt. Shades are one piece of fabric that rolls or folds. Most of what we install is motorized shades, because they look cleaner and seal better against light."),
+            ("Can you motorize the window treatments I already have?", "Sometimes. It depends on the shade, its size and its tube. Often a new motorized shade is the better value. Send us a photo and we'll tell you."),
+            ("How much do window treatments cost in NYC?", "It depends on window size, fabric, power and controls. Our cost guide shows published price ranges, and you get a written price for each window after we measure."),
+            ("Do you work with designers and architects?", "Yes. We work from their fabric and finish selections, coordinate the ceiling pockets and wiring with the contractor, and install at the end."),
+            COMMON_FAQ_BUILDING, COMMON_FAQ_WARRANTY]),
+ dict(slug="battery-operated-window-treatments-nyc", related=RELATED_SHADES, title="Battery Operated Window Treatments NYC | Shades",
+      desc="Battery operated window treatments in NYC: motorized shades with no wiring and no opened walls. Ideal for apartments, co-ops and rentals. (212) 540-1199.",
+      crumb="Battery Operated Window Treatments", img="dtv-installations-living-room-terrace-door-shade.webp",
+      eyebrow="Battery Operated", h1="Battery Operated Window Treatments in NYC",
+      lead="Motorized shades with no wires and no opened walls. They run from a remote, a keypad or your phone, and they fit finished apartments, co-ops and rentals.",
+      sections=[
+        ("Why battery operated", ["In a finished apartment, the hard part of motorized shades is getting power to the window. Battery shades skip that. The batteries sit inside the shade, so nothing gets cut open and there is no plaster to patch.", "They do the same things a wired shade does: remote, keypad, phone and schedules."],
+         ["No electrician and no wire to the window", "No opened walls, no patching, no painting", "Works in co-ops, condos and rentals", "Add one window now and more later", "Same remotes, keypads and app as wired shades"]),
+        ("Lutron battery shades", [f'We are an authorized Lutron dealer and install its battery shades, including Serena and Triathlon. Triathlon works with RadioRA 3, so shades and lights can share one keypad. Compare the lines on our <a href="lutron-shades.html" {A}>Lutron shades page</a>.', "Lutron rates Serena battery shades at roughly three to five years per set, depending on how often they move. When they run low, you change them yourself or we come do it."],
+         ["Roller shades in light filtering, solar and blackout fabrics", "Remote for one shade or a group", "Wall keypads that need no new wiring", "Phone app with schedules", "Battery changes and service after the install"]),
+        ("When wired is the better choice", [f'If your walls or ceiling are already open, run the wire. You never change a battery, and it handles very large shades and big groups better. We tell you which one fits after we see the windows. See <a href="window-treatments-nyc.html" {A}>all window treatments</a> or <a href="motorized-shades-cost.html" {A}>what they cost</a>.'],
+         ["You're renovating or building", "You have a full wall of glass or very large windows", "The shades will move many times a day", "You want them hidden in a ceiling pocket"]),
+      ],
+      fig=("dtv-installations-living-room-shades-lowered-evening.webp", "Living room with motorized shades lowered over a terrace door and a narrow window"),
+      faqs=[("How long do the batteries last?", "Lutron rates its Serena battery shades at roughly three to five years per set, depending on how often they move. Large or heavy shades that move all day use them faster."),
+            ("What happens when the batteries die?", "The shade stops moving until you change them. It's a quick swap, and we can come do it for you, especially on high windows."),
+            ("Are battery operated shades quiet?", "Yes, a good motor is a low hum. We can show you one running before you order."),
+            ("Can battery shades run on a schedule?", "Yes. With the right hub they open and close by time of day or by sunrise and sunset, the same as wired shades."),
+            ("Do they cost less than hardwired shades?", "The motor costs more, but you skip the wiring and wall repair. In a finished apartment that usually makes battery the cheaper job overall. We price it both ways if you ask."),
+            ("Do I need co-op board approval?", "Battery shades usually don't involve wall work, so many buildings treat them as a simple installation. Rules differ, so check with your managing agent. We send the certificate of insurance they ask for."),
+            COMMON_FAQ_WARRANTY]),
+]
+
 
 def build(p):
     url = BASE + p["slug"] + ".html"
@@ -192,11 +243,13 @@ def build(p):
         if i == 0:
             body.append(figure(*p["fig"]))
     body.append(faq_html(p["faqs"]))
-    body.append(related([l for l in RELATED_ALL if l[0] != p["slug"] + ".html"]))
+    body.append(related([l for l in p.get("related", RELATED_ALL) if l[0] != p["slug"] + ".html"]))
     tail = "\n".join(tpl[136:])
     (SITE / (p["slug"] + ".html")).write_text("\n".join(out) + "\n" + "\n".join(body) + "\n" + tail)
     print("wrote", p["slug"], len(plain_title), len(p["desc"]))
 
 
+import sys
 for p in PAGES:
-    build(p)
+    if len(sys.argv) < 2 or p["slug"] in sys.argv[1:]:
+        build(p)
