@@ -175,6 +175,8 @@ PAGES += [
          ["One button for a single shade, a room or the whole apartment", "Schedules: down when the sun hits, back up at sunset", "Shades and lights on the same keypad", "Phone control when you're away", "Every shade lined up at the same height"]),
         ("Battery operated or hardwired", [f'<a href="battery-operated-window-treatments-nyc.html" {A}>Battery operated window treatments</a> go into a finished apartment with no wall opening. Hardwired shades need a wire at each window, so they fit best in a renovation, when the walls or ceiling are already open.', "If you're renovating, call us before the ceiling closes. That's the time to build a pocket, so the shade disappears when it's up."],
          ["Battery: finished homes, rentals, co-ops, a few windows", "Hardwired: renovations, new construction, many or very large windows", "Recessed ceiling pockets, planned with your contractor", "A mix of both when some windows are easy to wire and some aren't"]),
+        ("Commercial window treatments", ["Offices, conference rooms, showrooms, restaurants and hotels need shades that match across the whole floor and run without anyone thinking about it. Solar shades cut glare on screens, and blackout or room-darkening shades let a conference room show a presentation in daylight.", f'We can tie conference room shades to the room controls, so they drop when the meeting starts. See <a href="conference-room.html" {A}>conference room AV</a>.'],
+         ["Solar shades for open offices and glass walls", "Conference room shades on the same control as the screen", "Matching fabric and height across a full floor", "Grouped by side of the building and set on a schedule", "COI, freight elevator and after-hours work, no surcharge"], "commercial"),
         ("From measuring to the last shade", [f'Window treatments are custom made, so the measuring matters most. We measure every window ourselves, bring fabric samples to your light, and give you a written price. For what moves the price, see <a href="motorized-shades-cost.html" {A}>what motorized shades cost</a>.'],
          ["Visit, measurements and fabric samples", "Written quote, window by window", "Shades ordered to your exact sizes", "Installation, leveling and programming", "We show you the keypad, the app and the schedule"]),
       ],
@@ -238,8 +240,9 @@ def build(p):
                 ln = f'<script type="application/ld+json">{json.dumps(crumb, ensure_ascii=False)}</script>'
         out.append(ln)
     body = [hero(p["img"], p["eyebrow"], p["h1"], p["lead"])]
-    for i, (t, ps, items) in enumerate(p["sections"]):
-        body.append(section(i + 1, t, ps, items, dark=(i % 2 == 0)))
+    for i, (t, ps, items, *anchor) in enumerate(p["sections"]):
+        sec = section(i + 1, t, ps, items, dark=(i % 2 == 0))
+        body.append(sec.replace("<section ", f'<section id="{anchor[0]}" ', 1) if anchor else sec)
         if i == 0:
             body.append(figure(*p["fig"]))
     body.append(faq_html(p["faqs"]))
