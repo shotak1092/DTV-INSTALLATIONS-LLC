@@ -1,8 +1,8 @@
 """Add/refresh the Residential and Commercial dropdowns on every page. Safe to re-run. Keeps line counts unchanged."""
 import re, pathlib
 SITE = pathlib.Path(__file__).resolve().parent.parent / "site"
-RES = [("window-treatments-nyc", "Window Treatments"), ("battery-operated-window-treatments-nyc", "Battery Operated Shades"), ("lutron-shades", "Lutron Shades"),
-       ("roller-blackout-solar-shades", "Roller, Blackout &amp; Solar"), ("shading-lighting", "Shades &amp; Lighting"), ("smart-home", "Smart Home"),
+RES = [("window-treatments-nyc", "Window Treatments"), ("shading-lighting", "Lighting Control"), ("battery-operated-window-treatments-nyc", "Battery Operated Shades"), ("lutron-shades", "Lutron Shades"),
+       ("roller-blackout-solar-shades", "Roller, Blackout &amp; Solar"), ("smart-home", "Smart Home"),
        ("home-theater", "Home Theater"), ("home-audio", "Home Audio"), ("tv-mounting", "TV Mounting"), ("cctv", "Security Cameras"), ("intercom", "Video Intercom"), ("residential", "All Residential")]
 COM = [("window-treatments-nyc", "Window Treatments", "#commercial"), ("conference-room", "Conference Rooms"), ("zoom-rooms-nyc", "Zoom Rooms"), ("neat-board-installation-nyc", "Neat Boards"),
        ("microsoft-teams-rooms-nyc", "Teams &amp; Logitech Rooms"), ("office-sound-system-nyc", "Office Sound Systems"), ("digital-signage", "Digital Signage"),
@@ -11,8 +11,8 @@ CSS = ("/*dd*/.dd{position:relative;display:inline-flex;align-items:flex-start;g
        ".dd-m{display:none;position:absolute;top:100%;left:-18px;z-index:50;min-width:250px;padding:12px 0;background:#15120f;border:1px solid rgba(212,175,85,.35);box-shadow:0 18px 40px rgba(0,0,0,.6)}"
        ".dd:hover .dd-m,.dd:focus-within .dd-m,.dd.on .dd-m{display:block}.dd-m a{display:block;padding:10px 20px;color:#ece6dc;font-size:14px;letter-spacing:.02em;text-transform:none;white-space:nowrap}"
        ".dd-m a:hover,.dd-m a:focus{background:rgba(212,175,85,.14);color:#f6f1e8}@media(hover:none){.dd:hover:not(.on) .dd-m,.dd:focus-within:not(.on) .dd-m{display:none}.dd-b{padding:10px 12px;margin:-7px 0 0}}/*/dd*/")
-JS = ("<script data-dd>document.querySelectorAll('.dd-b').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=!d.classList.contains('on');"
-      "document.querySelectorAll('.dd.on').forEach(function(x){x.classList.remove('on');x.querySelector('.dd-b').setAttribute('aria-expanded','false')});if(o)d.classList.add('on');b.setAttribute('aria-expanded',o)})});"
+JS = ("<script data-dd>document.querySelectorAll('.dd-b').forEach(function(b){function T(e){e.preventDefault();e.stopPropagation();var d=b.parentNode,o=!d.classList.contains('on');"
+      "document.querySelectorAll('.dd.on').forEach(function(x){x.classList.remove('on');x.querySelector('.dd-b').setAttribute('aria-expanded','false')});if(o)d.classList.add('on');b.setAttribute('aria-expanded',o)}b.addEventListener('click',T);b.parentNode.firstElementChild.addEventListener('click',T)});"
       "document.addEventListener('click',function(){document.querySelectorAll('.dd.on').forEach(function(x){x.classList.remove('on');x.querySelector('.dd-b').setAttribute('aria-expanded','false')})})</script>")
 n = 0
 for f in list(SITE.glob("*.html")) + list(SITE.glob("blog/*.html")):
