@@ -14,7 +14,88 @@ SONY_BP8 = "https://sony.mediaroom.com/2024-09-05-Cinema-is-Coming-Home-Sony-Ele
 JVC_NZ800 = "https://www.jvc.com/usa/projectors/procision/dla-nz800/"
 JVC_NZ800_SPECS = "https://www.projectorcentral.com/jvc-dla-nz800.htm"
 
+LUTRON_SYS = "https://support.lutron.com/uk/en/product/radiora3/article/system-design-setup/Which-Lutron-Residential-System-is-Best-for-Me"
+LUTRON_RA3 = "https://support.lutron.com/mx/es/product/radiora3/article/system-design-setup/RadioRA-3-System-Overview"
+LUTRON_NEUTRAL = "https://support.lutron.com/us/en/product/maestro/article/product-selection/Why-do-I-need-a-neutral"
+NYC_ELEC = "https://www.nyc.gov/site/buildings/property-or-business-owner/project-requirements-owner-electrical.page"
+
 POSTS = [
+dict(
+ slug="lighting-control-installer-nyc",
+ date="2026-12-25",
+ title="Lighting Control Installer in NYC: What to Ask Before You Hire",
+ desc="Hiring a lighting control installer in NYC: Caséta vs RadioRA 3 vs HomeWorks, neutral wires and LED dimming, electrician permits, and co-op and condo logistics.",
+ h1="Lighting Control Installer in NYC",
+ hero="dtv-installations-lutron-dimmers-keypads-four-gang.webp",
+ alt="Four-gang wall box of Lutron dimmers and keypads",
+ lead="A good lighting control installer in New York does three things well: picks the right system for the size of the home, gets the wall boxes and LED loads right so nothing flickers or buzzes, and works inside the building's rules without stalling the job. Here's what that looks like in practice, and what to ask whoever you hire.",
+ sections=[
+  ("The short answer", [
+    "Hire someone who designs the system before selling the dimmers. That means a walkthrough of every room, a load schedule (what fixture is on which circuit and what kind of LED driver it uses), keypad locations agreed with you, and a clear answer on who handles the line-voltage wiring. In NYC that last part is not optional, which we'll get to below.",
+    "For most apartments and houses, the system choice comes down to Lutron Caséta, RadioRA 3 or HomeWorks. The right one depends on size, keypads and how much you want the lights, shades and AV tied together.",
+  ]),
+  ("Caséta, RadioRA 3 or HomeWorks", [
+    f"Lutron describes Caséta as \"a DIY entry into Lutron smart home control,\" with wireless coverage of about 2,500 square feet and a maximum of 75 devices on one hub and one repeater ([Lutron]({LUTRON_SYS})). RadioRA 3 is the professional system: Lutron says it \"can only be programmed by qualified installers\" and lists coverage of 7,500 square feet. HomeWorks QSX is the top tier, requiring \"installation and programming by a qualified Lutron Pro Installer,\" with up to 10,000 zones and coverage up to 50,000 square feet (same source).",
+    ("table", ["", "Caséta", "RadioRA 3", "HomeWorks QSX"], [
+      ["Typical fit", "Apartment, a few rooms", "Full apartment or townhouse", "Large homes, full renovations"],
+      ["Wireless coverage (Lutron)", "About 2,500 sq ft", "7,500 sq ft", "Up to 50,000 sq ft"],
+      ["Keypads", "Pico remotes", "Keypads", "Wired and wireless keypads"],
+      ["Programming", "Homeowner or pro", "Qualified installer", "Lutron Pro Installer"]]),
+    "In a one- or two-bedroom where you want dimming and a few scenes, Caséta is honest value. Once you want engraved keypads by the door and bed, scenes across the whole home, and shades on the same system, RadioRA 3 is where we usually land. A big townhouse or a combined apartment in a full gut is HomeWorks territory. More on the first two in our [Caséta vs RadioRA 3 comparison](lutron-caseta-vs-radiora-3.html).",
+  ]),
+  ("Range matters in concrete buildings", [
+    f"Wireless systems have real distance rules. For RadioRA 3, Lutron says all Sunnata devices \"should be located within 75ft of the processor,\" Clear Connect Type A devices \"must be within 30ft of the RadioRA 3 processor OR Repeater,\" and repeaters must be within 60 feet of the processor or another repeater ([Lutron]({LUTRON_RA3})). Lutron also says the processor or hub \"must be hardwired (connected via ethernet cable) to your network\" ([Lutron]({LUTRON_SYS})).",
+    "Those are open-air numbers. A high-rise with concrete slabs and core walls, or a brownstone with masonry between floors, eats signal. We place the processor centrally with a network drop, map the device locations on the floor plan, and add repeaters where the walls call for them, rather than finding out on programming day that the primary bedroom keypad won't pair.",
+  ]),
+  ("Neutral wires and LED dimming", [
+    f"This is where most flicker and buzz complaints start. Lutron's own guidance: \"If you are using LEDs, we highly recommend using Neutral-based dimmers,\" because the neutral gives the dimmer a stable reference and stops current leaking through the fixture ([Lutron]({LUTRON_NEUTRAL})). Lutron also notes that whether you have a neutral in the box depends on how the house is wired.",
+    "Prewar NYC apartments often don't. Older switch loops, shallow boxes in plaster walls and decades of patchwork are normal. Before quoting, we open a sample of boxes, check for neutrals and depth, and match each dimmer to the fixture's driver type. A good installer will ask what your downlights and tape lights are before recommending a dimmer, not after.",
+  ]),
+  ("The electrician question in NYC", [
+    f"NYC Department of Buildings is clear on this: \"No installation and modification to any electrical systems can be performed without a permit and a Licensed Master Electrician\" ([NYC DOB]({NYC_ELEC})). Even replacement and repair work, the page says, \"requires a NYC Licensed Master Electrician and an electrical permit\" (same source).",
+    "Swapping a wall dimmer is line-voltage work. So when you hire for lighting control, ask exactly who pulls the permit and does the high-voltage side. On our jobs, we design the system, supply the Lutron equipment, handle the low-voltage and network side, and do all the programming, working alongside the licensed electrician on the project. If you're renovating, that's usually the GC's electrician, and we give them a device schedule so every box is the right depth with a neutral where it's needed.",
+  ]),
+  ("Co-op and condo logistics", [
+    ("ul", [
+      "**Alteration agreements.** Many boards want lighting and electrical work described in the alteration application. Get the scope in writing early.",
+      "**COIs.** Management will want a certificate of insurance naming the building before anyone starts. We provide ours with $2M coverage.",
+      "**Work hours and freight.** Most buildings limit noisy work to weekday hours and require the freight elevator booked for equipment. Plan the schedule around both.",
+      "**Panel access.** Dimming modules and processors need a home. In apartments that's usually a closet or the panel area, so confirm there's room and ventilation before you plan a wired system.",
+    ]),
+  ]),
+  ("Shades on the same system", [
+    "The best reason to put lighting on RadioRA 3 or HomeWorks is that motorized shades can run on the same keypads and schedules. One Good Morning button raises the bedroom shades and brings the lights up slowly; one Goodnight button by the door turns everything off and closes the living room. That's the work we do every day: see our [shading and lighting](../shading-lighting.html) and [Lutron shades](../lutron-shades.html) pages.",
+  ]),
+  ("Questions to ask any installer", [
+    ("ul", [
+      "Are you an authorized Lutron dealer, and which systems do you program?",
+      "Will you check my wall boxes for neutrals and depth before quoting?",
+      "Who handles the permit and the line-voltage wiring?",
+      "Where will the processor go, and how is it connected to the network?",
+      "What does the keypad engraving and scene list look like before install day?",
+      "What's the warranty on labor and parts, and who do I call when something changes?",
+    ]),
+  ]),
+  ("How we handle it", [
+    "NYC Shades & Lights is the shading, lighting and AV side of DTV Installations LLC, a licensed low-voltage and AV integrator with about 19 years in NYC and more than 1,000 projects across NY, NJ and CT. We're an authorized dealer for all major brands, including Lutron.",
+    ("ul", [
+      "A walkthrough of every room, a sample of wall boxes opened, and a load schedule before the quote.",
+      "A line-item quote: processor, dimmers, keypads, shades, programming, each one visible.",
+      "Coordination with the licensed electrician on the line-voltage side, and the building paperwork, including COIs with $2M coverage.",
+      "No extra charge for Manhattan, union or after-hours work.",
+      "Programming and engraving reviewed with you, then a walkthrough for everyone in the home.",
+      "One-year warranty on labor and parts.",
+    ]),
+    "See our [Lutron dealer page](../lutron-dealer-nyc.html) and [smart home work in Manhattan](../smart-home-manhattan.html), or call (212) 540-1199.",
+  ]),
+ ],
+ faq=[("Do I need a licensed electrician to install smart dimmers in NYC?", f"Yes. NYC DOB says no installation or modification of electrical systems can be performed without a permit and a Licensed Master Electrician ([NYC DOB]({NYC_ELEC})). We design, supply and program the system and coordinate with the electrician."),
+      ("Which Lutron system is right for my apartment?", f"Caséta suits smaller apartments: Lutron lists about 2,500 sq ft of coverage and up to 75 devices ([Lutron]({LUTRON_SYS})). For keypads, whole-home scenes and shades together, RadioRA 3 is usually the better fit."),
+      ("Why do my LED lights flicker on a dimmer?", f"Often it's a dimmer without a neutral or one not matched to the LED driver. Lutron highly recommends neutral-based dimmers for LEDs ([Lutron]({LUTRON_NEUTRAL}))."),
+      ("Does the Lutron processor need a wired network connection?", f"Yes. Lutron says the hub or processor must be hardwired to your network with an ethernet cable ([Lutron]({LUTRON_SYS}))."),
+      ("Can lighting and motorized shades run on the same keypad?", "Yes. On RadioRA 3 and HomeWorks, one keypad button or app scene can set the lights and move the shades together."),
+      ("Do you handle co-op and condo paperwork?", "Yes. We provide COIs with $2M coverage and schedule around the building's work hours and freight elevator rules.")],
+),
 dict(
  slug="what-motorized-shades-cost-nyc",
  date="2026-12-17",
