@@ -109,7 +109,7 @@ def build(p):
         {"@type": "Service", "name": p["h1"], "serviceType": p.get("service", "Motorized shade installation"), "url": url,
          "areaServed": p.get("area", ["Manhattan", "Brooklyn", "Queens", "Staten Island", "The Bronx", "Long Island", "Westchester", "New Jersey", "Connecticut"]),
          "provider": {"@type": "HomeAndConstructionBusiness", "name": "NYC Shades & Lights", "parentOrganization": {"@type": "Organization", "name": "DTV Installations LLC"},
-                      "telephone": "+1-212-540-1199", "url": DOMAIN + "/", "address": {"@type": "PostalAddress", "streetAddress": "116 E 31st St", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US"}}},
+                      "telephone": "+1-212-540-1199", "url": DOMAIN + "/", "address": {"@type": "PostalAddress", "streetAddress": "2205 Avenue Z, Office 2B", "addressLocality": "Brooklyn", "addressRegion": "NY", "postalCode": "11235", "addressCountry": "US"}}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in p["faq"]]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},

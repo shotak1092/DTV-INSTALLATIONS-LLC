@@ -177,7 +177,7 @@ dict(
     ]),
   ]),
   ("Homes and offices", [
-    "We install shades in apartments, penthouses and townhouses, and in offices and showrooms, including a 96-shade Lutron roller shade installation in a Midtown office building. Our New York office is at 116 E 31st St.",
+    "We install shades in apartments, penthouses and townhouses, and in offices and showrooms, including a 96-shade Lutron roller shade installation in a Midtown office building. Our office is at 2205 Avenue Z, Office 2B, Brooklyn.",
     "See [Lutron shade lines](lutron-shades.html), [roller, blackout and solar fabrics](roller-blackout-solar-shades.html) and the [cost guide](motorized-shades-cost.html).",
   ]),
   ("Neighborhoods we cover", [
