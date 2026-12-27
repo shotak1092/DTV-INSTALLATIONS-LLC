@@ -265,7 +265,7 @@ def build(p):
             body.append(figure(*p["fig"]))
     body.append(faq_html(p["faqs"]))
     body.append(related([l for l in p.get("related", RELATED_ALL) if l[0] != p["slug"] + ".html"]))
-    tail = "\n".join(tpl[136:])
+    tail = "\n".join(tpl[next(i for i, l in enumerate(tpl) if "min-height: 480px" in l and l.lstrip().startswith("<section")):])  # closing call-to-action onward
     (SITE / (p["slug"] + ".html")).write_text("\n".join(out) + "\n" + "\n".join(body) + "\n" + tail)
     print("wrote", p["slug"], len(plain_title), len(p["desc"]))
 
