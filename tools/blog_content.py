@@ -19,7 +19,82 @@ LUTRON_RA3 = "https://support.lutron.com/mx/es/product/radiora3/article/system-d
 LUTRON_NEUTRAL = "https://support.lutron.com/us/en/product/maestro/article/product-selection/Why-do-I-need-a-neutral"
 NYC_ELEC = "https://www.nyc.gov/site/buildings/property-or-business-owner/project-requirements-owner-electrical.page"
 
+PALLADIOM_WF = "https://www.lutron.com/us/en/window-treatments/shades/palladiom-roller-shades?sku=palladiom-wire-free-roller-shades"
+TRI_FAQ = "https://support.lutron.com/us/en/product/shades/component/roller-shades/triathlon-battery-powered/faqs"
+LUTRON_BATT = "https://assets.lutron.com/a/documents/048561_Optimizing-Battery-Life.pdf"
+
 POSTS = [
+dict(
+ slug="lutron-shade-installer-nyc",
+ date="2026-12-29",
+ title="Lutron Shade Installer in NYC: Battery vs Wired, Blocking and Building Rules",
+ desc="What a Lutron shade installer in NYC actually decides for you: battery or wired, Palladiom or Triathlon, blocking in concrete and plaster, wireless range, and co-op and condo logistics.",
+ h1="Lutron Shade Installer in NYC",
+ hero="dtv-installations-loft-motorized-roller-shades-lowered.webp",
+ alt="Loft with Lutron motorized roller shades lowered",
+ lead="Hiring a Lutron shade installer in New York comes down to four calls made before anything is ordered: battery or wired power, which shade line fits the window, what the brackets screw into, and how the shades talk to the rest of the home. Get those right and the shades go up in a day and run quietly for years. Get them wrong and you live with it, because some of these choices can't be changed after the order.",
+ sections=[
+  ("The short answer", [
+    "Pick an installer who measures and checks the mounting surface themselves, asks how you use each room, and tells you up front which choices are locked in at the order. On Lutron, power is one of them.",
+    f"Lutron's own FAQ for Triathlon shades is blunt: \"you must specify your power source – either battery or wired – at the time of your order\" ([Lutron]({TRI_FAQ})). Its battery application note adds that Triathlon \"cannot be field-converted from battery-powered to wired-power\" ([Lutron]({LUTRON_BATT})). So the battery-or-wire decision is the first thing we settle on every job.",
+  ]),
+  ("Battery or wired: how we decide", [
+    f"Battery shades make sense when the walls are closed and nobody wants to open plaster. Lutron's Palladiom Wire-Free shade lists a \"3-5 year typical battery life with up to 6 D-Cell alkaline batteries\" ([Lutron]({PALLADIOM_WF})). That figure depends on use. Lutron's battery-life note says \"how often the shade is moved will have a noticeable impact on battery life\" and bases its estimates on two up-and-down cycles a day for Serena and Triathlon roller shades ([Lutron]({LUTRON_BATT})).",
+    f"Wired shades make sense in a gut renovation or any room where the ceiling or walls are open. You never touch a battery, and the low-voltage cable costs little when it goes in before drywall. Lutron's Triathlon FAQ notes those shades \"run on 12V and cannot be used with 35V power panels,\" and can run on individual 12V supplies or the Triathlon power panel ([Lutron]({TRI_FAQ})). That matters when you mix shade lines in one home: the power plan has to match the product.",
+    ("table", ["", "Battery", "Wired (low voltage)"], [
+      ["Best for", "Finished apartments, rentals, one-off windows", "Renovations, ceiling pockets, large window walls"],
+      ["Wall or ceiling work", "None for power", "Cable to each shade, power supply or panel"],
+      ["Upkeep", "Battery changes every few years", "None for power"],
+      ["Can switch later?", "No, set at order (Triathlon)", "No, set at order (Triathlon)"]]),
+    "In a prewar apartment with finished plaster, we usually go battery. In a high-rise combination or brownstone gut where the GC has the ceilings open, we run wire and plan pockets.",
+  ]),
+  ("Palladiom or Triathlon", [
+    f"Both are Lutron, both run on the same systems. Palladiom Wire-Free is the architectural line: Lutron lists sizes from \"21\\\"-144\\\" wide x 12\\\"-144\\\" high—varies by fabric,\" operation at \"less than 35 dBA at 3ft,\" and an eight-year limited warranty ([Lutron]({PALLADIOM_WF})). The brackets and tube are exposed and designed to be seen, so it suits lofts and modern rooms where there's no pocket.",
+    f"Triathlon is the workhorse we put behind a fascia or in a pocket. Lutron says the WIDR version covers windows \"up to 144\\\" wide and 144\\\" tall\" ([Lutron]({TRI_FAQ})). Both lines use Intelligent Hembar Alignment, which Lutron says on Triathlon \"compensates for the difference in voltage between old and new batteries\" so side-by-side shades stop at the same line ([Lutron]({TRI_FAQ})). On Palladiom, Lutron specs alignment within 1/8 inch across shades ([Lutron]({PALLADIOM_WF})).",
+  ]),
+  ("What the brackets screw into", [
+    f"Lutron's Palladiom spec says it plainly: \"The shade system must be mounted to blocking or other suitable structural material\" ([Lutron]({PALLADIOM_WF})). In NYC that's the part that takes experience.",
+    ("ul", [
+      "**Concrete ceilings in high-rises.** Solid, but every anchor has to be drilled, and many buildings restrict coring and drilling hours. We map bracket locations before the drill comes out.",
+      "**Prewar plaster.** Plaster over lath or block can crumble at the edge of a window head. We find solid material or add blocking rather than trusting a toggle.",
+      "**Brownstone window heads.** Deep masonry openings are great for inside mounts, but they are rarely square. We measure at several points and size the shade to the tightest one.",
+      f"**Shallow heads.** Palladiom needs \"no more than 3.25 inches of vertical space\" for its brackets, per Lutron ([Lutron]({PALLADIOM_WF})), which helps on low window heads where a fascia won't fit.",
+    ]),
+  ]),
+  ("Wireless range and the rest of the system", [
+    f"Palladiom Wire-Free uses Lutron's Clear Connect Type A radio with a listed \"30 ft wireless control range,\" and Lutron says it works with \"HomeWorks QSX, RadioRA 3, RA2 Select, and Caséta\" ([Lutron]({PALLADIOM_WF})). For app control on Triathlon, Lutron says a Caséta PRO SmartHub or another Lutron processor is required ([Lutron]({TRI_FAQ})).",
+    "Thirty feet in open air is not thirty feet through a concrete core wall. We place the processor or repeaters so every shade has a clean path, and test each one before the crew leaves. The same system can run your lights, so one keypad can open the bedroom shades and bring the lights up. If you're choosing a system, see [Caséta vs RadioRA 3](lutron-caseta-vs-radiora-3.html) and our [lighting control installer guide](lighting-control-installer-nyc.html).",
+  ]),
+  ("Battery care, done right", [
+    f"If you go battery, Lutron's note has rules worth following: replace all batteries in a shade at once \"with brand-new batteries, all from the same package,\" and don't mix brands or chemistries. A red LED blink every five seconds means \"Expect to replace within the next 3 months\" ([Lutron]({LUTRON_BATT})). We show you where the battery access is and leave you the right replacements.",
+  ]),
+  ("Co-op and condo logistics", [
+    ("ul", [
+      "**COIs first.** Management wants a certificate of insurance naming the building before anyone walks in. We send ours, with $2M coverage, ahead of the visit.",
+      "**Freight and hours.** Long shade boxes go up the freight elevator, booked in advance, during the building's work hours.",
+      "**Alteration rules.** Wired shades that need new low-voltage cable or a new outlet may belong in the alteration application. We give the board a clear scope.",
+      "**Window walls and facades.** Some condos have rules on what can be seen from outside. Ask about required fabric colors or backings before choosing fabric.",
+    ]),
+  ]),
+  ("How we handle it", [
+    "NYC Shades & Lights is the shading, lighting and AV side of DTV Installations LLC, a licensed low-voltage and AV integrator with about 19 years in NYC and more than 1,000 projects across NY, NJ and CT. We're an authorized dealer for all major brands, including Lutron.",
+    ("ul", [
+      "We measure every window ourselves and check what each bracket will mount to.",
+      "We settle battery or wired per room before ordering, and plan the power with your contractor if walls are open.",
+      "Line-item quote: fabric, motor, brackets, pocket or fascia, controls and programming.",
+      "Building paperwork handled, including COIs with $2M coverage. No extra charge for Manhattan, union or after-hours work.",
+      "Programming, keypad scenes and a walkthrough, with a one-year warranty on labor and parts.",
+    ]),
+    "See our [Lutron shades](../lutron-shades.html) page, shade work in [Manhattan](../motorized-shades-manhattan.html) and [Brooklyn](../motorized-shades-brooklyn.html), or call (212) 540-1199.",
+  ]),
+ ],
+ faq=[("Can a battery Lutron shade be switched to wired later?", f"Not on Triathlon. Lutron says the power source must be chosen at the time of order and the shade cannot be field-converted ([Lutron]({TRI_FAQ}))."),
+      ("How long do Lutron shade batteries last?", f"Lutron lists 3 to 5 years typical for Palladiom Wire-Free on D-cell alkaline batteries ([Lutron]({PALLADIOM_WF})). How often the shade moves has a big effect."),
+      ("How big can a Lutron motorized shade be?", f"Lutron lists Palladiom Wire-Free up to 144 inches wide and 144 inches high, varying by fabric, and Triathlon WIDR up to 144 by 144 inches ([Lutron]({TRI_FAQ}))."),
+      ("Are Lutron motorized shades loud?", f"No. Lutron rates Palladiom Wire-Free at less than 35 dBA at 3 feet ([Lutron]({PALLADIOM_WF}))."),
+      ("Do Lutron shades work with Caséta and RadioRA 3?", f"Yes. Lutron lists Palladiom Wire-Free as compatible with HomeWorks QSX, RadioRA 3, RA2 Select and Caséta ([Lutron]({PALLADIOM_WF}))."),
+      ("Do you handle co-op and condo requirements?", "Yes. We provide COIs with $2M coverage, book the freight elevator and work within the building's hours.")],
+),
 dict(
  slug="lighting-control-installer-nyc",
  date="2026-12-25",
@@ -275,12 +350,13 @@ dict(
 dict(
  slug="video-conferencing-installation-new-york-city",
  date="2026-12-22",
- title="Video Conferencing Installation NYC: Room-by-Room Guide",
- desc="What a Teams or Zoom room in NYC needs: network, camera, mics, displays, acoustics and light, plus the building logistics that slow office jobs down.",
- h1="Video Conferencing Installation in New York City",
+ modified="2026-12-26",
+ title="How to Plan a Video Conferencing Room in NYC: 7 Things",
+ desc="How to plan a Teams or Zoom room in NYC: network, camera, mics, displays, acoustics and light, plus the building logistics that slow office jobs down.",
+ h1="How to Plan a Video Conferencing Room in NYC",
  hero="dtv-installations-conference-room-commissioning.webp",
  alt="Conference room video system being commissioned",
- lead="Most bad meeting rooms in New York don't have bad equipment. They have a camera in the wrong spot, a single microphone for a twelve-foot table, glass walls that ring, and a network nobody planned for. Here's what a room actually needs, and what it takes to get it installed in an NYC office building.",
+ lead="Most bad meeting rooms in New York don't have bad equipment. They have a camera in the wrong spot, a single microphone for a twelve-foot table, glass walls that ring, and a network nobody planned for. Here's what a room actually needs, and how to plan it in an NYC office building. If you'd rather have us handle it, see [conference room AV and video conferencing installation](../conference-room.html).",
  sections=[
   ("The short answer", [
     "A video conferencing room that works every morning comes down to six things: a wired network drop, a camera below the display, microphone coverage at every seat, display size and count matched to the room, some acoustic treatment, and control of window light. The platform, Microsoft Teams Rooms or Zoom Rooms, decides the software and some network settings. It doesn't change the physics of the room.",
@@ -329,7 +405,7 @@ dict(
       "Commissioning: sign-in, firmware, password changes, a test call from every seat, and a short walkthrough for your staff.",
       "One-year warranty on labor and parts.",
     ]),
-    "See our [video conferencing](../video-conferencing.html) and [conference room](../conference-room.html) pages, or call (212) 540-1199 with your floor plan and room count.",
+    "See [conference room AV installation](../conference-room.html) and [Neat and Logitech systems](../video-conferencing.html), or call (212) 540-1199 with your floor plan and room count.",
   ]),
  ],
  faq=[("Can a Teams Room run on Wi-Fi?", f"It can, but Microsoft strongly recommends a wired connection and says initial setup should be done wired ([Microsoft]({MS_PREP})). We run a cable drop to every room we install."),

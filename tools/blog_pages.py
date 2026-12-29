@@ -48,7 +48,7 @@ def post_page(p):
         body_blocks.append(sp.body_html(blocks))
     faq = p.get("faq", [])
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "BlogPosting", "headline": p["h1"], "description": p["desc"], "datePublished": p["date"], "dateModified": p["date"],
+        {"@type": "BlogPosting", "headline": p["h1"], "description": p["desc"], "datePublished": p["date"], "dateModified": p.get("modified", p["date"]),
          "image": img, "mainEntityOfPage": url,
          "author": {"@type": "Organization", "name": "NYC Shades & Lights"},
          "publisher": {"@type": "Organization", "name": "NYC Shades & Lights", "logo": {"@type": "ImageObject", "url": DOMAIN + "/assets/img/nycsl-logo.png"}}},
