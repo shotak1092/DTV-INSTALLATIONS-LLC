@@ -226,3 +226,68 @@ dict(
       ("Can shades and lights be controlled together?", "Yes. On Lutron RadioRA 3 or HomeWorks, one keypad button can set shades and lights together, or run them on a schedule.")],
 ),
 ]
+
+# ---- NYC-wide hub: the page for "motorized shades NYC"
+PAGES.append(dict(
+ slug="motorized-shades-nyc.html",
+ title="Motorized Shades NYC | Lutron Dealer & Installer",
+ desc="Motorized shades in NYC, measured, installed and programmed by an authorized Lutron dealer. Battery or hardwired. Call (212) 540-1199.",
+ h1="Motorized Shades in NYC",
+ hero="dtv-installations-double-height-living-room-solar-shades-lowered.webp",
+ lead="Shades that open and close from a keypad, a remote, your phone or a schedule. We measure your windows, bring fabric to your light, install the shades and program them, in apartments, co-ops, brownstones and offices across New York City.",
+ area=["Manhattan","Brooklyn","Queens","The Bronx","Staten Island","Long Island","Westchester"],
+ photos=[],
+ sections=[
+  ("What motorized shades do", [
+   "A motorized shade has a small motor inside the tube. It moves without a cord, stops at the height you set, and can run on its own.",
+   ("ul", ["**Keypad on the wall.** One button for a shade, a room or the whole home.",
+           "**Remote or phone.** Move one shade or a group, including when you're away.",
+           "**Schedule.** Down when the sun hits the glass, back up at sunset.",
+           "**Voice.** Lutron's Caseta and RadioRA 3 systems work with Alexa, Google and Apple Home.",
+           "**Lights on the same button.** Shades and [Lutron lighting control](shading-lighting.html) run on one system."])]),
+  ("Which windows are worth motorizing", [
+   ("ul", ["**Tall or hard to reach.** Double-height living rooms, stairwells, windows behind a sofa or a tub.",
+           "**Wide glass.** A window wall where five or six shades should move together and line up.",
+           "**Bedrooms.** Blackout on a schedule, closed at night and open at your wake-up time.",
+           "**Strong sun.** Solar fabric that cuts glare and heat and keeps the view.",
+           "**Homes with children or pets.** No hanging cords."]),
+   "Not every window needs a motor. If it's one small window you pass every day, we'll say so."]),
+  ("Battery or hardwired", [
+   ("table", ["", "Battery", "Hardwired"], [
+     ["Best for", "Finished apartments, co-ops, rentals", "Renovations, new construction, very large windows"],
+     ["Walls", "Nothing gets opened", "A low-voltage wire runs to each window"],
+     ["Upkeep", "Change the batteries every few years", "No batteries"],
+     ["Lutron lines", "Serena, Triathlon", "Sivoia QS, Palladiom"]]),
+   "Palladiom also comes in a battery version. If you're renovating, call before the ceiling closes. That's when we can build a pocket so the shade disappears when it's up. More on [battery operated shades](battery-operated-window-treatments-nyc.html) and [Lutron shade lines](lutron-shades.html)."]),
+  ("Fabrics: solar, blackout, sheer or both", [
+   "Solar fabric handles daytime glare. Blackout handles sleep, and works best with side channels that close the light gaps at the edges. Light-filtering and sheer fabrics give privacy without a dark room. If one window needs two of those, we put two shades on the same bracket. See [roller, blackout and solar shades](roller-blackout-solar-shades.html)."]),
+  ("What moves the price", [
+   ("ul", ["**Size.** Wide and tall shades need bigger tubes and motors.",
+           "**Fabric.** Solar, blackout and designer fabrics are priced differently, and dual shades are two shades on one window.",
+           "**Power.** Battery saves the wiring. Hardwired saves the batteries.",
+           "**Controls.** A remote is the simplest. Keypads, schedules and lighting add to it.",
+           "**Mounting.** Ceiling pockets, side channels and scaffold work on high windows add labor."]),
+   "You get a written quote, window by window, after we measure. Read the [motorized shades cost guide](motorized-shades-cost.html) first if you want to plan a budget."]),
+  ("Co-ops, condos and offices", [
+   "Most of our shade work happens inside somebody else's building rules. We send the certificate of insurance for our $2 million liability policy, follow the alteration agreement, and book the freight elevator with the super. There's no extra charge for Manhattan travel or after-hours scheduling.",
+   "We also install in offices and showrooms, including a 96-shade Lutron job in a Midtown office building."]),
+  ("How a job runs", [
+   ("ul", ["**Visit.** We measure every window ourselves and bring fabric samples.",
+           "**Quote.** Itemized: shade, fabric, motor, controls and programming.",
+           "**Order.** Lutron makes the shades to your sizes.",
+           "**Install.** We hang and level the shades, then program the keypads, app and schedule.",
+           "**Support.** One year on labor and parts, and we stay on for changes after that."])]),
+  ("Where we install", [
+   "**[Manhattan](motorized-shades-manhattan.html):** Upper East Side, Upper West Side, Midtown, Chelsea, SoHo, Tribeca, Greenwich Village, Financial District and Harlem.",
+   "**[Brooklyn](motorized-shades-brooklyn.html):** brownstones, lofts and new condos, a short drive from our office at 2205 Avenue Z.",
+   "We also work in Queens, the Bronx, Staten Island, Long Island, [Westchester](westchester-ny.html), [New Jersey](bergen-county-nj.html) and [Connecticut](connecticut.html)."]),
+ ],
+ faq=[
+  ("How much do motorized shades cost in NYC?", "It depends on the window size, fabric, power and controls. We give you a written price for each window after we measure. Our cost guide explains what moves the number."),
+  ("Do I need an electrician for motorized shades?", "Not for battery shades. Hardwired shades need a low-voltage wire to each window, which our licensed low-voltage team runs. A renovation is the best time to do it."),
+  ("Do motorized shades work with Alexa, Google Home and Apple Home?", "Yes, through Lutron's Caseta and RadioRA 3 systems, along with Lutron's own app, keypads and remotes."),
+  ("Can you motorize the shades I already have?", "Sometimes. It depends on the shade, its size and its tube. Often a new motorized shade is the better value. Send us a photo and we'll tell you."),
+  ("Can I start with one room?", "Yes. Many clients start with a bedroom or living room and add shades, keypads or lights later on the same Lutron system."),
+  ("Do you fix Lutron shades that somebody else installed?", "Yes. We adjust limits, replace batteries, re-program and troubleshoot existing Lutron shade systems."),
+  ("Are you an authorized Lutron dealer?", "Yes. NYC Shades & Lights is the shading and lighting division of DTV Installations, an authorized Lutron dealer with about 19 years in New York and more than 1,000 projects."),
+ ]))

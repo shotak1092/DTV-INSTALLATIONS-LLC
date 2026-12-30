@@ -72,7 +72,7 @@ def faq_html(faq):
 
 RELATED = [("shading-lighting.html", "Shades &amp; Lighting"), ("lutron-shades.html", "Lutron Shades"),
            ("roller-blackout-solar-shades.html", "Roller, Blackout &amp; Solar"), ("motorized-shades-cost.html", "Shade Cost Guide"),
-           ("motorized-shades-manhattan.html", "Shades in Manhattan"), ("motorized-shades-brooklyn.html", "Shades in Brooklyn"),
+           ("motorized-shades-nyc.html", "Motorized Shades NYC"), ("motorized-shades-manhattan.html", "Shades in Manhattan"), ("motorized-shades-brooklyn.html", "Shades in Brooklyn"),
            ("smart-home.html", "Smart Home"), ("contact.html", "Request a Quote")]
 
 def related(slug):

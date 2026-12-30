@@ -96,6 +96,7 @@ MAP = {
  "lutron-shades": "loft keypad dh-low bk-black roman pocket",
  "lutron-dealer-nyc": "keypad dimmers hw dh-low roman loft",
  "roller-blackout-solar-shades": "terrace wf-low swatch dh-low bk-black pocket-solar",
+ "motorized-shades-nyc": "terrace wf-low roman keypad pocket kitchen",
  "motorized-shades-manhattan": "terrace loft roman pocket corner keypad",
  "motorized-shades-brooklyn": "bk-black bk-up loft-wide bay fascia keypad",
  "motorized-shades-cost": "dh-half bk-black kitchen swatch pocket loft",
@@ -157,7 +158,8 @@ def thumb(src):  # 900px copy so the grid loads fast on phones
     return f"assets/grid/{out.name}"
 def fig(src, cap): return f'<figure><img src="{thumb(src)}" alt="{cap}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>'
 for k in P: assert (SITE / path(k)).exists(), k
-for slug, keys in MAP.items():
+import sys
+for slug, keys in ((k, v) for k, v in MAP.items() if not sys.argv[1:] or k in sys.argv[1:]):
     f = SITE / f"{slug}.html"; s = f.read_text()
     a = s.index("</header>"); b = s.index("<footer") if "<footer" in s else len(s)
     parts = re.split(r"(?=<section)", s[a:b])
