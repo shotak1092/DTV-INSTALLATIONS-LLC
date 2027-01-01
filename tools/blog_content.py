@@ -23,7 +23,84 @@ PALLADIOM_WF = "https://www.lutron.com/us/en/window-treatments/shades/palladiom-
 TRI_FAQ = "https://support.lutron.com/us/en/product/shades/component/roller-shades/triathlon-battery-powered/faqs"
 LUTRON_BATT = "https://assets.lutron.com/a/documents/048561_Optimizing-Battery-Life.pdf"
 
+ZR_START = "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063391"
+ZR_REQ = "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060469"
+ZR_CERT = "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061345"
+ZR_CTRL = "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059373"
+ZR_SCHED = "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061511"
+ZR_BW = "https://library.zoom.com/admin-corner/network-management/quality-of-service-and-network-best-practices-explainer/calculating-bandwidth-usage-for-zoom-meetings-and-phone"
+
 POSTS = [
+dict(
+ slug="zoom-room-installer-nyc",
+ date="2027-01-01",
+ title="Zoom Room Installer in NYC: Hardware, Licenses, Network and Setup",
+ desc="What a Zoom Room installer in NYC should handle: licenses and admin roles, appliance or PC, certified hardware, bandwidth per room, controllers, scheduling displays and building logistics.",
+ h1="Zoom Room Installer in NYC",
+ hero="dtv-installations-boardroom-displays-projection-angle.webp",
+ alt="Boardroom with wall displays set up for video meetings",
+ lead="A Zoom Room installer in New York should hand you a room that joins a meeting with one tap on the first morning, not a box of hardware and a login problem. That takes five decisions before install day: licensing and admin access, appliance or computer, certified hardware sized to the room, network capacity, and where the controller and scheduling panel go. Here's how we work through each one.",
+ sections=[
+  ("The short answer", [
+    f"A Zoom Room is a meeting room that runs Zoom on its own dedicated hardware. Zoom says each room needs, at minimum, \"a Zoom Rooms Appliance, iPad, macOS, or Windows computer,\" and that to deploy a full room \"your account must include Zoom Room licenses or a free 30-day trial\" ([Zoom]({ZR_START})). Add a camera, microphones, speakers, a display and a touch controller, and you have a room.",
+    "The hardware is the easy part. What holds rooms up in NYC offices is the stuff around it: nobody on the client side has the right admin role, the firewall blocks the room, the display wall has no backing, or the freight elevator isn't booked. A good installer sorts all of that before the crew shows up.",
+  ]),
+  ("Licenses and admin access come first", [
+    f"Before we sign a single room in, someone on your Zoom account has to be able to manage rooms. Zoom's setup guide says those users \"must be assigned a user role with the Zoom Rooms administration privilege\" ([Zoom]({ZR_START})). In a lot of companies the Zoom account belongs to IT or an outside MSP, so we ask for that access, or a person who has it, at the walkthrough.",
+    f"If you want to test before buying, Zoom notes that \"a test Zoom Room does not require a Zoom Rooms license\" ([Zoom]({ZR_START})). For production rooms, count one license per room. Zoom's guide also walks through connecting your calendar, with Google Calendar, Office 365 and Exchange listed as options (same source). That's what puts the meeting list on the controller and lets people tap Join instead of typing a meeting ID.",
+  ]),
+  ("Appliance or computer", [
+    "Most rooms we build today run on an appliance: a video bar or board with the compute built in, plus a table controller. It's one device to mount and manage, and it fits small and medium rooms well. A Windows or Mac computer makes sense in large rooms and boardrooms with separate ceiling mics, multiple displays or more complex audio.",
+    f"Zoom's system requirements show how the computer scales with the room. For a huddle room, the basic Windows spec is a 10th-generation Intel Core i5 with 8GB of memory, or a Mac Mini M1 with 8GB. A large room steps up to a 12th-generation Core i7 with 16GB, or a Mac Mini M2 with 16GB. A boardroom at the performance tier calls for an Intel Ultra 7 with 32GB, or a Mac Mini M4 Pro with 32GB ([Zoom]({ZR_REQ})). Zoom lists Windows 11, macOS 12 or higher and Android AOSP 12 or higher as the recommended operating systems (same source).",
+    ("table", ["Room", "Typical build", "Zoom spec if PC or Mac"], [
+      ["Huddle", "Video bar + controller", "Basic: Core i5 10th gen, 8GB / Mac Mini M1, 8GB"],
+      ["Large room", "Bar or PC with ceiling mics", "Basic: Core i7 12th gen, 16GB / Mac Mini M2, 16GB"],
+      ["Boardroom", "PC or Mac, dual displays, pro audio", "Performance tier: Intel Ultra 7, 32GB / Mac Mini M4 Pro, 32GB"]]),
+  ]),
+  ("Stick to certified hardware", [
+    f"Zoom publishes a certified hardware list, and we build from it. Zoom says appliances, controllers, schedulers and all-in-one systems on the list carry \"a 2-year certification,\" while USB cameras, speakerphones and pro audio devices carry \"a 3-year certification,\" after which the device \"needs to undergo recertification\" ([Zoom]({ZR_CERT})). The list covers brands including Neat, Logitech, Poly, Yealink, Cisco, Jabra, DTEN, Crestron and Shure (same source).",
+    "That matters when you buy. A discounted bar that dropped off the list may still work, but it's not the device Zoom tests new software against. We check the list when we quote, not from memory. For Neat specifically, see our [Neat Board installation](../neat-board-installation-nyc.html) page.",
+  ]),
+  ("Plan bandwidth per room, and run a cable", [
+    f"Zoom's own estimates for a Zoom Room at 1080p are 4 Mbps up and 4 Mbps down with one display, and 4 up and 8 down with two. At three displays the download reaches 12 Mbps ([Zoom]({ZR_BW})). Zoom explains that in rooms \"with more than a single video screen, the download bandwidth will be increased per-screen,\" and that screen sharing from a room \"will add 150-300kbps\" (same source). Zoom calls these estimated peak figures, so treat them as a floor.",
+    ("table", ["Zoom Room at 1080p", "Upload", "Download"], [
+      ["1 display", "4 Mbps", "4 Mbps"],
+      ["2 displays", "4 Mbps", "8 Mbps"],
+      ["3 displays", "4 Mbps", "12 Mbps"]]),
+    f"Multiply by every room that could be in a call at 10 AM on a Monday, then add the rest of the office. Zoom's setup guide describes the room appliance or computer on wired networking as \"recommended\" ([Zoom]({ZR_START})), and we run a dedicated drop to every room. Zoom also lists configuring the \"firewall and/or web proxy server\" as an early setup step (same source). Ports and proxy details are in our [video conferencing room planning guide](video-conferencing-installation-new-york-city.html). In older Midtown and Downtown buildings the IDF is often across the floor, so we confirm the cable path during the walkthrough.",
+  ]),
+  ("The controller and the scheduling panel", [
+    f"The controller is what people actually touch. Zoom supports certified controllers such as the Neat Pad and Logitech Tap IP, as well as iPads on iPadOS 12 or above and commercial Android tablets on Android 8.0 or above, with 8 inches or larger recommended ([Zoom]({ZR_CTRL})). A room supports \"a maximum of ten controllers simultaneously\" (same source). Many certified controllers run on PoE, which means one cable to the table and no power brick under it.",
+    f"A scheduling display is a tablet mounted outside the door that shows whether the room is free and lets people book it. Zoom says scheduling displays \"are included with the purchase of one or more Zoom Rooms subscription,\" that up to 10 can be tied to one room, and that they need to be on the same network as the room ([Zoom]({ZR_SCHED})). Zoom also notes they are not supported with iPad-based Zoom Rooms (same source). On glass-fronted NYC conference rooms, the door mullion is usually the only place for one, so we plan a low-voltage path there before the drywall or glass is closed.",
+  ]),
+  ("NYC building logistics", [
+    ("ul", [
+      "**COIs.** Commercial buildings want a certificate of insurance naming the landlord and managing agent before we get past the lobby. We send ours, with $2M coverage, in advance.",
+      "**Freight and work hours.** Displays and boards come up the freight elevator, booked ahead. Drilling and core work often has to happen before or after business hours.",
+      "**Union buildings.** We work in them, and there's no extra charge for Manhattan, union or after-hours work.",
+      "**Glass and demising walls.** Heavy boards and displays need real backing. We check wall construction before anything is ordered.",
+      "**Window light.** A west-facing room at 4 PM backlights everyone on camera. Motorized shades and a Meeting lighting scene fix it. See our [shading and lighting work](../shading-lighting.html).",
+    ]),
+  ]),
+  ("How we handle it", [
+    "NYC Shades & Lights is the shading, lighting and AV side of DTV Installations LLC, a licensed low-voltage and AV integrator with about 19 years in NYC and more than 1,000 projects across NY, NJ and CT. We're an authorized dealer for all major brands, including Lutron.",
+    ("ul", [
+      "A walkthrough of each room: seating, wall construction, windows, network path, power and who holds Zoom admin access.",
+      "A line-item quote per room from Zoom's certified list: bar or computer, camera, audio, display, controller, scheduling panel, cabling and labor.",
+      "Install scheduled around your building, with COIs handled by us.",
+      "Sign-in to your Zoom account, calendar check, firmware, and a test call from every seat.",
+      "A short walkthrough for your team, and a one-year warranty on labor and parts.",
+    ]),
+    "See our [Zoom Rooms](../zoom-rooms-nyc.html) and [conference room AV](../conference-room.html) pages, or call (212) 540-1199 with your floor plan and room count.",
+  ]),
+ ],
+ faq=[("Does every Zoom Room need a license?", f"A production room needs a Zoom Rooms license or Zoom's 30-day trial. Zoom says a test Zoom Room does not require a license ([Zoom]({ZR_START}))."),
+      ("How much bandwidth does a Zoom Room use?", f"Zoom estimates 4 Mbps up and 4 Mbps down for a 1080p room with one display, rising to 8 Mbps down with two displays ([Zoom]({ZR_BW})). Plan for every room in use at once."),
+      ("Do scheduling displays cost extra?", f"Zoom says scheduling displays are included with a Zoom Rooms subscription, with up to 10 per room ([Zoom]({ZR_SCHED})). You still buy the tablet or panel and the mount."),
+      ("Can an iPad be the Zoom Room controller?", f"Yes. Zoom supports iPads on iPadOS 12 or above, as well as certified controllers like the Neat Pad and Logitech Tap IP ([Zoom]({ZR_CTRL}))."),
+      ("Should we use an appliance or a PC?", "For huddle and medium rooms, an appliance bar is simpler to install and manage. Large rooms and boardrooms with ceiling mics and several displays often run better on a Windows or Mac computer sized to Zoom's specs."),
+      ("Do you install Zoom Rooms in Manhattan office buildings after hours?", "Yes. There's no extra charge for Manhattan, union or after-hours work, and we provide COIs with $2M coverage.")],
+),
 dict(
  slug="lutron-shade-installer-nyc",
  date="2026-12-29",
